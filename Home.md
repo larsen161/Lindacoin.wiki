@@ -1,3 +1,4 @@
+# Lindacoin Cold Hot Masternode Setup Guide
 This detailed guide is a forked version from the initial one made by [NerdyUser](https://github.com/NerdyUser) for the Linda community and will lead you how to setup a Hot (Linux) & Cold (Windows) Masternode. If you need any help, feel free to join us on Discord: https://discord.gg/SHNjQBv
 
 # Before you start
