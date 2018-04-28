@@ -181,10 +181,3 @@ If you followed this guide you don’t have to backup your VPS wallet, but you h
 _What is different if my Cold wallet is on Mac?_
 
 Not much, only the location of your backend files (appdata), for the rest it’s all the same.
-
-
-***
-
-```
-A donation will be appreciated Linda address: LSAK1TsEFP71Vt4CKTcpUkuVmAWaSiRdfk
-```
