@@ -2,3 +2,4 @@
 * [Before you start](https://github.com/larsen161/Lindacoin/wiki#before-you-start)
 * [Cold wallet setup](https://github.com/larsen161/Lindacoin/wiki#cool-wallet-setup)
 * [Hot wallet setup](https://github.com/larsen161/Lindacoin/wiki#hot-wallet-setup)
+* [Finalising the configuration](https://github.com/larsen161/Lindacoin/wiki#finalising-the-configuration)
