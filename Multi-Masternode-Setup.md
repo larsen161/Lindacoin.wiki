@@ -65,7 +65,7 @@ user@server:~$ vi ~/.Linda/masternode.conf
 
 13. Start the masternode
 
-`user@server:~$ Lindad masternode start`
+`user@server:~$ Lindad masternode start-many`
 
 14. Check that there’s no errors. It should return successfully started masternode
 
