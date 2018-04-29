@@ -1,0 +1,1 @@
+[Lindacoin Cold Hot Masternode Setup Guide](https://github.com/larsen161/Lindacoin/wiki#lindacoin-cold-hot-masternode-setup-guide)
