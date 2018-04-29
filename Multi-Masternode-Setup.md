@@ -4,12 +4,12 @@ The following guide is the setup I've used to run multiple masternodes all withi
 
 `user@server:~$ Lindad -daemon`
 
-2. Create a new wallet address and call it masternode01. Repeat this as many times as necessary.
+2. Create a new wallet address and call it mn01. Repeat this as many times as necessary.
 ```
-user@server:~$ Lindad getnewaddress masternode01
-user@server:~$ Lindad getnewaddress masternode02
+user@server:~$ Lindad getnewaddress mn01
+user@server:~$ Lindad getnewaddress mn02
 ...
-user@server:~$ Lindad getnewaddress masternode15
+user@server:~$ Lindad getnewaddress mn15
 ```
 
 3. Send exactly 2M coins (after fees) to your addresses and wait for the confirmations. Check for confirmations using this command.
@@ -20,10 +20,10 @@ user@server:~$ Lindad getnewaddress masternode15
 ```
 user@server:~$ Lindad masternode outputs
 {
-    "string-from-masternode-here" : "1",
-    "string-from-masternode-here" : "1",
-    "string-from-masternode-here" : "1",
-    "string-from-masternode-here" : "1"
+    "string-from-mn00-here" : "1",
+    "string-from-mn01-here" : "1",
+    "string-from-mn02-here" : "1",
+    "string-from-mn03-here" : "1"
 }
 
 ```
