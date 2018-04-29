@@ -11,7 +11,7 @@ The following guide is the setup I've used to run multiple masternodes all withi
 user@server:~$ Lindad getnewaddress mn00
 ```
 
-3. Send exactly 2M coins (after fees) to your addresses and wait for the confirmations. Check for confirmations using this command.
+3. Send exactly 2M coins (after fees) to your addresses and wait for the confirmations. Wait for 15 confirmations using this command.
 
 `user@server:~$ Lindad gettransaction your-txnid-of-transfer | grep confirmations`
 
