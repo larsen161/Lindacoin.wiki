@@ -162,10 +162,14 @@ You should get: `Successfully started 1 masternodes...`
 # Extra validation step
 
 * Go to your VPS
+
 `user@server:~# Lindad masternode start`. 
+
 If you get `masternode started remotely` your masternode is running, congrats!
 
-Your masternode will appear in the list under **Masternodes** but this can take some time. It will also take around 1 hour for you masternode to update it stats (so you will see around 1 hour: Active (secs): xxx).
+Your masternode will appear in the list under **Masternodes** but this can take some time. It will also take around 1 hour for you masternode to update it stats. You can find your masternode from your Linux machine by running the following, replacing the IP with your own:
+
+`user@server:~# Lindad masternode list | grep 1.2.3.4`
 
 # Some more info
 
