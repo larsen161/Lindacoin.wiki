@@ -4,4 +4,4 @@
 * [Multi Masternode Setup](https://github.com/larsen161/Lindacoin/wiki/Multi-Masternode-Setup)
 
 # Introduction
-The following project is a collection of information regarding the [Lindacoin](https://lindacoin.com/) project primarily focused on using the wallet on Linux.
+The following is a collection of information regarding the [Lindacoin](https://lindacoin.com/) project primarily focused on using the wallet on Linux.
