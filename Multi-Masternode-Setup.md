@@ -2,7 +2,7 @@ The following guide is the setup I've used to run multiple masternodes all withi
 
 1. Make sure Lindad is running
 
-`user@server:~$ Lindad`
+`user@server:~$ Lindad -daemon`
 
 2. Create a new wallet address and call it masternode01. Repeat this as many times as necessary.
 ```
@@ -57,7 +57,7 @@ user@server:~$ vi ~/.Linda/masternode.conf
 
 11. Start the wallet again
 
-`user@server:~$ Lindad -deamon`
+`user@server:~$ Lindad`
 
 12. Unlock your wallet - **remember to use a space ahead of Lindad so that your passphrase is not saved to .bash_history**. A single quote is needed especially when you have special characters so they are escaped correctly.
 
