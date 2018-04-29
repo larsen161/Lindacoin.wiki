@@ -4,9 +4,8 @@ This detailed guide is a forked version from the initial one made by [NerdyUser]
 # Before you start
 * A Linda masternode requires 2000000 (2 million) coins, you can buy these coins at the following exchanges: https://lindacoin.com/#exchanges.
 * We refer to Hot wallet as the Masternode that is running on the VPS. We call it hot because it’s directly accessible on port TCP 33820 for 24/7 and much vulnerable than the Cold wallet. The hot wallet has a balance of zero coins and this will stay zero forever. If you follow this guide you don't need to configure port forwarding on the VPS
-* We refer to Cold wallet as the Windows QT software that’s installed on your home PC, safe behind a firewall. This Linda wallet contains the 2M coins for the Masternode. This wallet doesn’t need to be only 24/7 with a static IP address. Don’t stake the wallet with the 2M coins in, it will cause the coins to split and disable your masternode
+* We refer to Cold wallet as the Windows QT software that’s installed on your home machine, safe behind a firewall. This wallet can also be run on Mac or Linux. This Linda wallet contains the 2M coins for the Masternode. This wallet doesn’t need to be on 24/7 with a static IP address. Don’t stake the wallet with the 2M coins in, it will cause the coins to split and disable your masternode.
 * All masternode payouts will come in your cold wallet (even when it isn’t online)
-* In this guide you will find some lines of text you have to copy, it has a dot in front of it, you can copy all the text in once. The dots won't be copied
 * Follow all provide steps exactly & read the guide first before starting
 
 # Why do you need a VPS for the masternode?
