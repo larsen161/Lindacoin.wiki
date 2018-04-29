@@ -1,23 +1,22 @@
-# Lindacoin Hot Cool Masternode Setup Guide
+* [Introduction](https://github.com/larsen161/Lindacoin/wiki#introduction)
+* [Before you start](https://github.com/larsen161/Lindacoin/wiki#before-you-start)
+* [Cool wallet setup](https://github.com/larsen161/Lindacoin/wiki#cool-wallet-setup)
+* [Hot wallet setup](https://github.com/larsen161/Lindacoin/wiki#hot-wallet-setup)
+* [Finalising the configuration](https://github.com/larsen161/Lindacoin/wiki#finalising-the-configuration)
+
+# Introduction
 This detailed guide is a forked version from the initial one made by [NerdyUser](https://github.com/NerdyUser) for the Linda community. **It contains security enhancements, deploys a Linda.conf file and automatic bootstraping of your instance.** If you need any help, feel free to join us on Discord: https://discord.gg/SHNjQBv
 
-# Before you start
+# Lindacoin Hot Cool Masternode Setup Guide
+
+## Before you start
 * A Linda masternode requires 2000000 (2 million) coins, you can buy these coins at the following exchanges: https://lindacoin.com/#exchanges.
 * We refer to the Hot wallet as the Masternode that is running on the VPS. We call it hot because it’s directly accessible on port TCP 33820 for 24/7 and much vulnerable than the Cool wallet. The hot wallet has a balance of zero coins and this will stay zero forever. If you follow this guide you don't need to configure port forwarding on the VPS
 * We refer to the Cool wallet (a true [cold wallet](https://en.bitcoin.it/wiki/Cold_storage) has never been online) as the Windows QT software that’s installed on your home machine, safe behind a firewall. This wallet can also be run on Mac or Linux. This Linda wallet contains the 2M coins for the Masternode and doesn’t need to be on 24/7 with a static IP address. Don’t stake the wallet with the 2M coins in, it will cause the coins to split and disable your masternode.
 * All masternode payouts will come in your Cool wallet (even when it isn’t online)
 * Follow all provide steps exactly & read the guide first before starting
 
-# Why do you need a VPS for the masternode?
-
-* The masternode needs to be online 24/7 with low latency
-* A static IP address is required
-* You need some IT knowledge (port forwarding, firewall rules, networking...) if you run the masternode at home
-* Security! Every IP can be traced, if you run a masternode at home you can become an easily target for criminals (they know you have cryptocurrency)
-
-***
-
-# Cool wallet setup
+## Cool wallet setup
 * Download the Windows QT software from: https://github.com/Lindacoin/Linda/releases
 * Open the download file and extract the file to your desktop PC
 * Open the file & next until finished
@@ -37,7 +36,7 @@ This detailed guide is a forked version from the initial one made by [NerdyUser]
 
 * Never give out these 2 keys to anyone. Copy these 2 files to a temporary notepad file. If the “masternode outputs” shows nothing you didn’t send yourself EXACTLY 2M Linda or it isn’t confirmed yet.
 
-# Hot wallet setup
+## Hot wallet setup
 * Rent a VPS from Vultr. Please use this referral link: https://www.vultr.com/?ref=7394984 (If you don’t have an account, you help me by using this link.)
 * Order a new server:
 1. Server location: Pick one, doesn’t matter
@@ -114,7 +113,7 @@ If the blocks are still the same, try the same command in 15 minutes. If it then
 
 Check the public blockchain: https://prohashing.com/explorer/Lindacoin/ to see the current block, if this block is the same as the blockid you get from 'Lindad getinfo' your masternode is synced
 
-# Finalising the configuration
+## Finalising the configuration
 * Go back to your Windows Linda software and close the wallet
 * Go to the AppData folder: “%AppData%\Roaming\Linda” and edit Linda.conf to this (copy text below):
 
@@ -159,7 +158,7 @@ Go to Help – Debug Window – Console and perform `masternode start-many`
 
 You should get: `Successfully started 1 masternodes...`
 
-# Extra validation step
+## Extra validation step
 
 * Go to your VPS
 
@@ -172,6 +171,12 @@ Your masternode will appear in the list under **Masternodes** but this can take 
 `user@server:~# Lindad masternode list | grep 1.2.3.4`
 
 # Some more info
+_Why do you need a VPS for the masternode?_
+
+* The masternode needs to be online 24/7 with low latency
+* A static IP address is required
+* You need some IT knowledge (port forwarding, firewall rules, networking...) if you run the masternode at home
+* Security! Every IP can be traced, if you run a masternode at home you can become an easily target for criminals (they know you have cryptocurrency)
 
 _What happens if my VPS gets hacked?_
 
