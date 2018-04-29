@@ -13,6 +13,7 @@ user@server:~$ Lindad getnewaddress masternode15
 ```
 
 3. Send exactly 2M coins (after fees) to your addresses and wait for the confirmations. Check for confirmations using this command.
+
 `user@server:~$  Lindad gettransaction your-txnid-of-transfer | grep confirmations`
 
 4. Get the masternode output values for each address using the following command.
