@@ -4,71 +4,76 @@ The following guide is the setup I've used to run multiple masternodes all withi
 
 `user@server:~$ Lindad -daemon`
 
-2. Create a new wallet address and call it mn01. Repeat this as many times as necessary.
+2. Create a new wallet address and call it mn00.
 ```
-user@server:~$ Lindad getnewaddress mn01
-user@server:~$ Lindad getnewaddress mn02
-...
-user@server:~$ Lindad getnewaddress mn15
+user@server:~$ Lindad getnewaddress mn00
 ```
 
 3. Send exactly 2M coins (after fees) to your addresses and wait for the confirmations. Check for confirmations using this command.
 
-`user@server:~$  Lindad gettransaction your-txnid-of-transfer | grep confirmations`
+`user@server:~$ Lindad gettransaction your-txnid-of-transfer | grep confirmations`
 
-4. Get the masternode output values for each address using the following command.
+4. Get the masternode output value for the mn00 address using the following command.
 ```
 user@server:~$ Lindad masternode outputs
 {
-    "string-from-mn00-here" : "1",
-    "string-from-mn01-here" : "1",
-    "string-from-mn02-here" : "1",
-    "string-from-mn03-here" : "1"
+    "string-from-mn00-here" : "1"
 }
-
 ```
-5. Get the masternode key and copy the output into the value for masternodeprivkey in your notes
+
+5. Repeat Step 2, 3 and 4 as many times as necessary. The masternode outputs is in an unknown order so doing these one by one helps match the outputs to the masternode address.
+```
+user@server:~$ Lindad getnewaddress mn01
+user@server:~$ Lindad gettransaction your-txnid-of-transfer | grep confirmations
+user@server:~$ Lindad masternode outputs
+{
+    "string-from-mn-here" : "1",
+    "string-from-mn-here" : "1",
+}
+```
+
+6. Get the masternode key and copy the output into the value for masternodeprivkey in your notes
 ```
 user@server:~$ Lindad masternode genkey
 output-will-be-here
 ```
-6. If you don't know your public IP, get it and save for the masternodeaddr value
+7. If you don't know your public IP, get it and save for the masternodeaddr value
 ```
 user@server:~$ curl ipinfo.io/ip
 your-ip-here
 ```
 
-7. Make sure port 33820 is open by using https://www.yougetsignal.com/tools/open-ports/. If its closed you need to open it through a security group rule or firewall rule generally within your hosting account settings rather than on the server directly. GCP, AWS, [Vultr](https://www.vultr.com/?ref=7394984)
+8. Make sure port 33820 is open by using https://www.yougetsignal.com/tools/open-ports/. If its closed you need to open it through a security group rule or firewall rule generally within your hosting account settings rather than on the server directly. GCP, AWS, [Vultr](https://www.vultr.com/?ref=7394984)
 
-8. Encrypt your wallet. Once encryption is complete, your wallet will shutdown **NB: It’s important for this next step that you use a space (not show below) ahead of this command. Your password is then not saved in the .bash_history**
+9. Encrypt your wallet. Once encryption is complete, your wallet will shutdown **NB: It’s important for this next step that you use a space (not show below) ahead of this command. Your password is then not saved in the .bash_history**
 
 `user@server:~$ Lindad encryptwallet 'your-password-here'`
 
-9. Replace your Linda.conf file with the following and then edit with your values:
+10. Replace your Linda.conf file with the following and then edit with your values:
 ```
 user@server:~$ wget --output-document ~/.Linda/Linda.conf https://raw.githubusercontent.com/larsen161/Lindacoin/master/Linda-multimn.conf
 user@server:~$ vi ~/.Linda/Linda.conf
 ```
 
-10. Get the default masternode.conf file and update it with your values
+11. Get the default masternode.conf file and update it with your values
 ```
 user@server:~$ wget --output-document ~/.Linda/masternode.conf https://raw.githubusercontent.com/larsen161/Lindacoin/master/masternode.conf
 user@server:~$ vi ~/.Linda/masternode.conf
 ```
 
-11. Start the wallet again
+12. Start the wallet again
 
 `user@server:~$ Lindad`
 
-12. Unlock your wallet - **remember to use a space ahead of Lindad so that your passphrase is not saved to .bash_history**. A single quote is needed especially when you have special characters so they are escaped correctly.
+13. Unlock your wallet - **remember to use a space ahead of Lindad so that your passphrase is not saved to .bash_history**. A single quote is needed especially when you have special characters so they are escaped correctly.
 
 `user@server:~$  Lindad walletpassphrase 'your-wallet-passphrase' 9999999999`
 
-13. Start the masternode
+14. Start the masternode
 
 `user@server:~$ Lindad masternode start-many`
 
-14. Check that there’s no errors. It should return successfully started masternode
+15. Check that there’s no errors. It should return successfully started masternode
 
 `user@server:~$ Lindad masternode debug`
 
