@@ -1,11 +1,11 @@
-# Lindacoin Cold Hot Masternode Setup Guide
+# Lindacoin Hot Cool Masternode Setup Guide
 This detailed guide is a forked version from the initial one made by [NerdyUser](https://github.com/NerdyUser) for the Linda community. **It contains security enhancements, deploys a Linda.conf file and automatic bootstraping of your instance.** If you need any help, feel free to join us on Discord: https://discord.gg/SHNjQBv
 
 # Before you start
 * A Linda masternode requires 2000000 (2 million) coins, you can buy these coins at the following exchanges: https://lindacoin.com/#exchanges.
-* We refer to Hot wallet as the Masternode that is running on the VPS. We call it hot because it’s directly accessible on port TCP 33820 for 24/7 and much vulnerable than the Cold wallet. The hot wallet has a balance of zero coins and this will stay zero forever. If you follow this guide you don't need to configure port forwarding on the VPS
-* We refer to Cold wallet as the Windows QT software that’s installed on your home machine, safe behind a firewall. This wallet can also be run on Mac or Linux. This Linda wallet contains the 2M coins for the Masternode and doesn’t need to be on 24/7 with a static IP address. Don’t stake the wallet with the 2M coins in, it will cause the coins to split and disable your masternode.
-* All masternode payouts will come in your cold wallet (even when it isn’t online)
+* We refer to the Hot wallet as the Masternode that is running on the VPS. We call it hot because it’s directly accessible on port TCP 33820 for 24/7 and much vulnerable than the Cool wallet. The hot wallet has a balance of zero coins and this will stay zero forever. If you follow this guide you don't need to configure port forwarding on the VPS
+* We refer to the Cool wallet (a true [cold wallet](https://en.bitcoin.it/wiki/Cold_storage) has never been online) as the Windows QT software that’s installed on your home machine, safe behind a firewall. This wallet can also be run on Mac or Linux. This Linda wallet contains the 2M coins for the Masternode and doesn’t need to be on 24/7 with a static IP address. Don’t stake the wallet with the 2M coins in, it will cause the coins to split and disable your masternode.
+* All masternode payouts will come in your Cool wallet (even when it isn’t online)
 * Follow all provide steps exactly & read the guide first before starting
 
 # Why do you need a VPS for the masternode?
@@ -17,7 +17,7 @@ This detailed guide is a forked version from the initial one made by [NerdyUser]
 
 ***
 
-# Cold wallet setup
+# Cool wallet setup
 * Download the Windows QT software from: https://github.com/Lindacoin/Linda/releases
 * Open the download file and extract the file to your desktop PC
 * Open the file & next until finished
@@ -28,7 +28,7 @@ This detailed guide is a forked version from the initial one made by [NerdyUser]
 * Copy the files from the ZIP file directly to this location (exclude `autoBootstrap.cmd`). Replace the files in the destination if asked
 * Open your Linda wallet again and copy your **MN1** address. Send EXACTLY 2000000 LINDA to this address. IF you send these coins directly from an exchange note exchange fees!
 * Your wallet now needs some time (from couple of minutes to couple of hours) to sync the remaining blocks
-* You will have to wait for 15 confirmations until the next steps for the Cold MN setup (you can continue with Hot wallet installation in the meantime)
+* You will have to wait for 15 confirmations until the next steps for the Cool Masternode setup (you can continue with Hot wallet installation in the meantime)
 * When your transaction has 15 confirmations, go to Help – Debug window – Console and perform 2 commands: (all lower text!)
 
 `masternode genkey`
@@ -144,7 +144,7 @@ addnode=seed11.linda-wallet.com
 
 * Make a new file “masternode.conf” (no capital letters and save it as type: All Files) with the following text:
 ```
-MNName IpVps:33820 MasternodeGenkeyColdWallet MasternodeOutputsColdWallet Index
+MNName IpVps:33820 MasternodeGenkeyCoolWallet MasternodeOutputsCoolWallet Index
 ```
 **Example**
 ```
@@ -175,12 +175,12 @@ Your masternode will appear in the list under **Masternodes** but this can take 
 
 _What happens if my VPS gets hacked?_
 
-Because of the Hot & Cold setup your coins are safe on your own PC, if people hack your VPS the only thing they can do is converting it for their self (but they need 2M coins for that) or shutting your VPS down... So, this isn’t a big deal...
+Because of the Hot & Cool setup your coins are safe on your own PC, if people hack your VPS the only thing they can do is converting it for their self (but they need 2M coins for that) or shutting your VPS down... So, this isn’t a big deal...
 
 _Do I need to backup my wallets?_
 
-If you followed this guide you don’t have to backup your VPS wallet, but you have to backup your Cold wallet 3 times and to be sure: encrypt it!! Safe every copy on different safe places.
+If you followed this guide you don’t have to backup your VPS wallet, but you have to backup your Cool wallet 3 times and to be sure: encrypt it!! Safe every copy on different safe places.
 
-_What is different if my Cold wallet is on Mac?_
+_What is different if my Cool wallet is on Mac?_
 
 Not much, only the location of your backend files (appdata), for the rest it’s all the same.
