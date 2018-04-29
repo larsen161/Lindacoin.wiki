@@ -67,17 +67,15 @@ user@server:~$ vi ~/.Linda/masternode.conf
 
 `user@server:~$ Lindad`
 
-13. Unlock your wallet - **remember to use a space ahead of Lindad so that your passphrase is not saved to .bash_history**. A single quote is needed especially when you have special characters so they are escaped correctly.
+13. Start your Masternode, passing the passphrase at the end - **remember to use a space ahead of Lindad so that your passphrase is not saved to .bash_history**. A single quote is needed especially when you have special characters so they are escaped correctly.
 
-`user@server:~$  Lindad walletpassphrase 'your-wallet-passphrase' 9999999999`
+`user@server:~$  Lindad masternode start-many 'your-wallet-passphrase'`
 
-14. Start the masternode
-
-`user@server:~$ Lindad masternode start-many`
-
-15. Check that there’s no errors. It should return successfully started masternode
-
-`user@server:~$ Lindad masternode debug`
+16. Check that there’s no errors. It should return masternode started remotely
+```
+user@server:~$ Lindad masternode debug
+masternode started remotely
+```
 
 
 # Example Linda.conf file
