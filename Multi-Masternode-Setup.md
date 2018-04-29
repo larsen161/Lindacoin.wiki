@@ -71,7 +71,7 @@ user@server:~$ vi ~/.Linda/masternode.conf
 
 `user@server:~$  Lindad masternode start-many 'your-wallet-passphrase'`
 
-16. Check that there’s no errors. It should return masternode started remotely
+14. Check that there’s no errors. It should return masternode started remotely
 ```
 user@server:~$ Lindad masternode debug
 masternode started remotely
