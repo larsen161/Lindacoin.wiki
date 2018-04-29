@@ -2,7 +2,7 @@ The following guide is the setup I've used to run multiple masternodes all withi
 
 1. Make sure Lindad is running
 
-`user@server:~$ Lindad -deamon`
+`user@server:~$ Lindad`
 
 2. Create a new wallet address and call it masternode01. Repeat this as many times as necessary.
 ```
