@@ -8,7 +8,7 @@ user@server:~$ Lindad getrawtransaction some-transaction-id-you-have
 user@server:~$ Lindad sendrawtransaction output-from-getrawtransaction
 ```
 
-Not technically a Lindad command but if you ever forget to space a command with your walletpassphrase this can help remove it from history before being written to .bash_history. Use the first commend to find which entry to delete then the 2nd to delete that entry.
+Not technically a Lindad command but if you ever forget to add an initial space to a command with your walletpassphrase this can help remove it from history before being written to .bash_history. Use the first commend to find which entry to delete then the 2nd to delete that entry.
 ```
 user@server:~$ history
 user@server:~$ history -d 10
