@@ -95,7 +95,6 @@ logtimestamps=1
 listen=0
 maxconnections=75
 
-port=33820
 masternode=1
 masternodeaddr=your-ip-goes-here:33820
 masternodeprivkey=your-string-goes-here
