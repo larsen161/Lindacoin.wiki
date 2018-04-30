@@ -29,9 +29,12 @@ user@server:~$ Lindad setaccount an-address-of-yours new-accountname
 ```
 user@server:~$ Lindad listreceivedbyaddress 0 true
 ```
+7. Find if your server by IP if it's on the masternode list
+```
+user@server:~$ Lindad masternode list | grep ip-you-are-looking-for
+```
 
 Others...
 ```
 user@server:~$ Lindad listaddressgroupings
-user@server:~$ Lindad masternode list | grep ip-you-are-looking-for
 ```
