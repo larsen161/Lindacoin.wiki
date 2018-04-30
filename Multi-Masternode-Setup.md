@@ -47,9 +47,10 @@ your-ip-here
 
 8. Make sure port 33820 is open by using https://www.yougetsignal.com/tools/open-ports/. If its closed you need to open it through a security group rule or firewall rule generally within your hosting account settings rather than on the server directly. GCP, AWS, [Vultr](https://www.vultr.com/?ref=7394984)
 
-9. Encrypt your wallet. Once encryption is complete, your wallet will shutdown **NB: It’s important for this next step that you use a space (not show below) ahead of this command. Your password is then not saved in the .bash_history**
-
-`user@server:~$ Lindad encryptwallet 'your-password-here'`
+9. Encrypt your wallet. Once encryption is complete, your wallet will shutdown **NB: It’s important for this next step that you use a space ahead of this command. Your password is then not saved in the .bash_history**
+```
+user@server:~$  Lindad encryptwallet 'your-password-here'
+```
 
 10. Replace your Linda.conf file with the following and then edit with your values:
 ```
