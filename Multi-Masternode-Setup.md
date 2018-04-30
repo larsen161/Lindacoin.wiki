@@ -92,7 +92,6 @@ staking=0
 listenonion=0
 logtimestamps=1
 
-maxuploadtarget=250
 listen=0
 maxconnections=75
 
