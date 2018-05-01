@@ -45,9 +45,9 @@ linda@mn-local01:~#  Lindad encryptwallet 'your-password-here'
 ```
 
 # Extras
-If you decide to use another port other than 33820 just open the new port up on ufw.
+* If you decide to use another port other than 33820 just open the new port up on ufw.
 ```
 linda@mn-local01:~# sudo ufw allow 33830
 ```
 
-You can adjust the RAM and CPUs your VM uses by going to **Settings > System > Motherboard** and **Settings > System > Processor** from the VirtualBox Manager
+* You can adjust the RAM and CPUs your VM uses by going to **Settings > System > Motherboard** and **Settings > System > Processor** from the VirtualBox Manager
