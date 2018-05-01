@@ -1,0 +1,20 @@
+The following 3.95GB ova file is ready to be imported into your own [VirtualBox](https://www.virtualbox.org/wiki/Downloads) and gives you a Linda wallet out of the box in less than 5 minutes.
+
+You'll notice that there's no wallet.dat file currently on the system so when you run Lindad for the first time a new wallet is created. You can use this ova as many times as you need to create new Linda wallet instances.
+
+Once the VM is booted up login with the following credentials
+```
+username: linda
+password: linda
+```
+
+Start the Linda wallet and wait for it to complete syncing. It's currently synced to block 411000 which was from 2018-05-01.
+```
+linda@mn-local01:~# Lindad
+```
+
+Check the sync process
+```
+linda@mn-local01:~# Lindad getinfo | grep blocks
+     "blocks" : 412707,
+```
