@@ -2,6 +2,13 @@ The following 3.95GB ova file is ready to be imported into your own [VirtualBox]
 
 You'll notice that there's no wallet.dat file currently on the system so when you run Lindad for the first time a new wallet is created. You can use this ova as many times as you need to create new Linda wallet instances.
 
+**OVA File Locations**
+* [nofile.io](https://nofile.io/f/T3Zw2BESBka/mn-local-01.ova)
+* Google Drive
+
+**Getting Started Video**
+* YouTube
+
 Once the VM is booted up login with the following credentials
 ```
 username: linda
