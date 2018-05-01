@@ -10,18 +10,23 @@ You'll notice that there's no wallet.dat file currently on the system so when yo
 **Getting Started Video**
 * YouTube
 
-Once the VM is booted up login with the following credentials
+# Setup Guide
+
+1. When importing the appliance be sure to tick "Reinitialise the MAC address of all network cards"
+2. Before starting the VM, to to Setting and check the Network settings are Bridged to your correct network adapter.
+
+3. Once the VM is booted up login with the following credentials
 ```
 username: linda
 password: linda
 ```
 
-Start the Linda wallet and wait for it to complete syncing. It's currently synced to block 411000 which was from 2018-05-01.
+4. Start the Linda wallet and wait for it to complete syncing. It's currently synced to block 412642 which was from 2018-05-01.
 ```
 linda@mn-local01:~# Lindad
 ```
 
-Check the sync process
+5. Check the sync process
 ```
 linda@mn-local01:~# Lindad getinfo | grep blocks
      "blocks" : 412707,
