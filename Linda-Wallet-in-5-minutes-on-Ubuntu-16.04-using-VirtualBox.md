@@ -32,7 +32,22 @@ linda@mn-local01:~# Lindad getinfo | grep blocks
      "blocks" : 412707,
 ```
 
+6. Get your Linda address
+```
+linda@mn-local01:~# Lindad listreceivedbyaddress 0 true
+```
+
+7. Encrypt your wallet.
+
+**NB: It’s important for this step that you use a space ahead of this command. Your password is then not saved in the .bash_history**
+```
+linda@mn-local01:~#  Lindad encryptwallet 'your-password-here'
+```
+
+# Extras
 If you decide to use another port other than 33820 just open the new port up on ufw.
 ```
 linda@mn-local01:~# sudo ufw allow 33830
 ```
+
+You can adjust the RAM and CPUs your VM uses by going to **Settings > System > Motherboard** and **Settings > System > Processor** from the VirtualBox Manager
