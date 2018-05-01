@@ -26,3 +26,8 @@ Check the sync process
 linda@mn-local01:~# Lindad getinfo | grep blocks
      "blocks" : 412707,
 ```
+
+If you decide to use another port other than 33820 just open the new port up on ufw.
+```
+linda@mn-local01:~# sudo ufw allow 33830
+```
