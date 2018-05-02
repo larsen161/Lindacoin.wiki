@@ -25,8 +25,9 @@ user@server:~$ Lindad listreceivedbyaddress 0 true
 user@server:~$  Lindad encryptwallet 'your-password-here'
 ```
 
-6. Start your masternode
+6. Start Lindad again and your masternode
 ```
+user@server:~$ Lindad
 user@server:~$ Lindad masternode start 'your-wallet-passphrase'
 ```
 
