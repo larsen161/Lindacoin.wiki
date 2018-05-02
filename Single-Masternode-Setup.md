@@ -25,11 +25,15 @@ user@server:~$ Lindad stop
 ```
 
 5. Get a bootstrap file and extract it
+```
 user@server:~$ wget https://transfer.sh/sPC2X/linda-v2-bootstrap-2018-05-01.tar.gz 
 user@server:~$ tar xvf linda-v2-bootstrap-2018-05-01.tar.gz -C ~/.Linda
+```
 
 13. Get your wallets address so you can send 2,000,000 LINDA to it
+```
 user@server:~$ Lindad listreceivedbyaddress 0 true
+```
 
 14. Make a key required for the masternode setup. Save this output for your Linda.conf file later in the steps
 ```
@@ -39,10 +43,14 @@ random-string-of-gibberish-is-output-here
 
 15. Encrypt your wallet
 NB: It’s important for this next step that you use a space ahead of this command. Your password is then not saved in the .bash_history
+```
 user@server:~$  Lindad encryptwallet 'your-password-here'
+```
 
 15. Get your public IP if you don’t know it
+```
 user@server:~$ curl ipinfo.io/ip
+```
 
 16. Edit your Linda.conf file to accommodate a masternode. It should look like this
 ```
