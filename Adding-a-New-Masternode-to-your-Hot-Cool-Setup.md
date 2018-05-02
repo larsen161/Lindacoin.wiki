@@ -6,7 +6,7 @@ masternode outputs
 ```
 4. Open your masternode.conf file to update the new output value.
 * Windows: %AppData%\Linda 
-* Mac: /Users/<username>/Library/Applicataion\ Data/Linda
+* Mac: ~/Library/Application\ Support/Linda/
 * Linux: ~/.Linda
 ```
 mn00 result-from-masternode-genkey result-from-masternode-outputs <1,0>
