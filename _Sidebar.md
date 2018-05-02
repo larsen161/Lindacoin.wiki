@@ -1,3 +1,4 @@
+* [Single Masternode Setup Guide](https://github.com/larsen161/Lindacoin/wiki/Single-Masternode-Setup)
 * [Hot Cool Masternode Setup Guide](https://github.com/larsen161/Lindacoin/wiki/Lindacoin-Hot-Cool-Masternode-Setup-Guide)
 * [Multi Masternode Setup (single wallet)](https://github.com/larsen161/Lindacoin/wiki/Multi-Masternode-Setup)
 * [Multi Masternode Setup (multi wallet)](https://github.com/larsen161/Lindacoin/wiki/)
