@@ -34,6 +34,11 @@ user@server:~$ Lindad listreceivedbyaddress 0 true
 user@server:~$ Lindad masternode list | grep ip-you-are-looking-for
 ```
 
+8. Find the ranking of a masternode
+```
+user@server:~$ Lindad masternode list rank | grep ip-you-are-looking-for
+```
+
 Others...
 ```
 user@server:~$ Lindad listaddressgroupings
