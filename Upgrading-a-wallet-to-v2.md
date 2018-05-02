@@ -29,6 +29,7 @@ user@server:~/.Linda$ wget https://transfer.sh/meqlu/linda-v2-bootstrap-2018-05-
 user@server:~/.Linda$ tar xvf linda-v2-bootstrap-2018-05-01.tar.gz
 ```
 6. Startup your new Linda wallet
+```
 user@server:~$ Lindad -daemon 
 user@server:~$ Lindad getinfo
 user@server:~$ Lindad 
