@@ -1,6 +1,6 @@
 Upgrading a wallet to v2
 Make sure to have a backup of your wallet.dat file before carrying out these steps. 
-
+# Linux
 1. Stop your v1 wallet
 ```
 user@server:~$ Lindad stop
@@ -25,7 +25,7 @@ user@server:~$ tar -xzvf Unix.Lindad.v2.0.0.1g.tar.gz -C /usr/local/bin/
 ```
 user@server:~/Linda/src$ cd ~/.Linda
 user@server:~/.Linda$ rm -rf database txleveldb blk0001.dat peers.dat
-user@server:~/.Linda$ wget https://transfer.sh/meqlu/linda-v2-bootstrap-2018-05-01.tar.gz
+user@server:~/.Linda$ wget https://transfer.sh/sPC2X/linda-v2-bootstrap-2018-05-01.tar.gz
 user@server:~/.Linda$ tar xvf linda-v2-bootstrap-2018-05-01.tar.gz
 ```
 6. Startup your new Linda wallet
@@ -35,3 +35,17 @@ user@server:~$ Lindad getinfo
 user@server:~$ Lindad 
 user@server:~$ Lindad repairwallet
 ```
+# Mac
+1. Get the unofficial Mac client - [Google Drive Link](https://drive.google.com/open?id=1C_9CZJYJirTw5DDLND6FSul-uQjEx7lg)
+2. Drag the new dmg file into your Applications folder (overwrite the existing)
+3. After attempting to run the wallet you'll need to open up **System Preferences > Security & Privacy** and allow the Linda wallet to Open Anyway. The run the Application again.
+4. After 15 seconds or so Quit the wallet
+5. Open up Terminal, remove some files, then get the bootstrap file and extract.
+```
+server:~ user$ cd ~/Library/Application\ Support/Linda/
+server:~ user$ rm -rf database txleveldb blk0001.dat peers.dat
+server:~ user$ curl -L https://transfer.sh/sPC2X/linda-v2-bootstrap-2018-05-01.tar.gz > linda-v2-bootstrap-2018-05-01.tar.gz
+server:~ user$ tar xvf linda-v2-bootstrap-2018-05-01.tar.gz
+server:~ user$ rm linda-v2-bootstrap-2018-05-01.tar.gz
+```
+6. Open up Linda again to complete the upgrade
