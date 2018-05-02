@@ -151,7 +151,10 @@ Save this file and open your Linda software again
 
 Let it sync for a couple of minutes to be sure that everything is running & synced
 
-Go to Help – Debug Window – Console and perform `masternode start-many`
+Go to Help – Debug Window – Console and perform
+```
+masternode start-many 'your-wallet-passphrase'
+```
 
 You should get: `Successfully started 1 masternodes...`
 
