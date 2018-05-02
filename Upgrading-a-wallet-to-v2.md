@@ -38,7 +38,7 @@ user@server:~$ Lindad repairwallet
 # Mac
 1. Get the unofficial Mac client - [Google Drive Link](https://drive.google.com/open?id=1C_9CZJYJirTw5DDLND6FSul-uQjEx7lg)
 2. Drag the new dmg file into your Applications folder (overwrite the existing)
-3. After attempting to run the wallet you'll need to open up **System Preferences > Security & Privacy** and allow the Linda wallet to Open Anyway. The run the Application again.
+3. After attempting to run the wallet you'll need to open up **System Preferences > Security & Privacy** and allow the Linda wallet to **Open Anyway**. Then run the Application again.
 4. After 15 seconds or so Quit the wallet
 5. Open up Terminal, remove some files, then get the bootstrap file and extract.
 ```
