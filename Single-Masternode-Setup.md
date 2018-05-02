@@ -66,7 +66,6 @@ staking=0
 listenonion=0
 logtimestamps=1
 
-port=33820
 masternode=1
 masternodeprivkey=your-private-key-here
 masternodeaddr=your-public-ip-here:33820
