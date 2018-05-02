@@ -81,7 +81,6 @@ rpcuser=
 rpcpassword=
 rpcallowip=127.0.0.1
 
-staking=1
 server=1
 listen=1
 daemon=1
