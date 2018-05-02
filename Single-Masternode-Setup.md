@@ -42,7 +42,7 @@ random-string-of-gibberish-is-output-here
 ```
 
 15. Encrypt your wallet
-NB: It’s important for this next step that you use a space ahead of this command. Your password is then not saved in the .bash_history
+**NB: It’s important for this next step that you use a space ahead of this command. Your password is then not saved in the .bash_history**
 ```
 user@server:~$  Lindad encryptwallet 'your-password-here'
 ```
