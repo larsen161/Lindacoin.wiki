@@ -42,13 +42,16 @@ user@server:~$ Lindad repairwallet
 4. After 15 seconds or so Quit the wallet
 5. Open up Terminal, remove some files, then get the bootstrap file and extract.
 ```
-server:~ user$ cd ~/Library/Application\ Support/Linda/
-server:~ user$ rm -rf database txleveldb blk0001.dat peers.dat
-server:~ user$ curl -L https://transfer.sh/sPC2X/linda-v2-bootstrap-2018-05-01.tar.gz > linda-v2-bootstrap-2018-05-01.tar.gz
-server:~ user$ tar xvf linda-v2-bootstrap-2018-05-01.tar.gz
-server:~ user$ rm linda-v2-bootstrap-2018-05-01.tar.gz
+mac:~ user$ cd ~/Library/Application\ Support/Linda/
+mac:Linda user$ rm -rf database txleveldb blk0001.dat peers.dat
+mac:Linda user$ curl -L https://transfer.sh/sPC2X/linda-v2-bootstrap-2018-05-01.tar.gz > linda-v2-bootstrap-2018-05-01.tar.gz
+mac:Linda user$ tar xvf linda-v2-bootstrap-2018-05-01.tar.gz
+mac:Linda user$ rm linda-v2-bootstrap-2018-05-01.tar.gz
 ```
 7. Edit the Linda.conf file to add new nodes, remove any existing ones you have.
+```
+mac:Linda~ user$ vi Linda.conf
+```
 ```
 seednode=seed1.linda-wallet.com
 seednode=seed2.linda-wallet.com
