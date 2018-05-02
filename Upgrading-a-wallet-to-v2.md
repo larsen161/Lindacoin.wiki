@@ -48,4 +48,18 @@ server:~ user$ curl -L https://transfer.sh/sPC2X/linda-v2-bootstrap-2018-05-01.t
 server:~ user$ tar xvf linda-v2-bootstrap-2018-05-01.tar.gz
 server:~ user$ rm linda-v2-bootstrap-2018-05-01.tar.gz
 ```
+7. Edit the Linda.conf file to add new nodes, remove any existing ones you have.
+```
+seednode=seed1.linda-wallet.com
+seednode=seed2.linda-wallet.com
+seednode=seed3.linda-wallet.com
+seednode=seed4.linda-wallet.com
+seednode=seed5.linda-wallet.com
+seednode=seed6.linda-wallet.com
+seednode=seed7.linda-wallet.com
+seednode=seed8.linda-wallet.com
+seednode=seed9.linda-wallet.com
+seednode=seed10.linda-wallet.com
+seednode=seed11.linda-wallet.com
+```
 6. Open up Linda again to complete the upgrade
