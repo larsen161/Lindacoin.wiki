@@ -55,9 +55,9 @@ mac:Linda user$ curl -L https://transfer.sh/N4OpZ/linda-v2-bootstrap-2018-05-03.
 mac:Linda user$ tar xvf linda-v2-bootstrap-2018-05-03.tar.gz
 mac:Linda user$ rm linda-v2-bootstrap-2018-05-03.tar.gz
 ```
-7. Edit the Linda.conf file to add new nodes, remove any existing ones you have. You may find that these are already in there but in case not this step is here.
+7. Make sure you see these in the Linda.conf file, adding them if necessary by changing **cat** to **nano**
 ```
-mac:Linda~ user$ vi Linda.conf
+mac:Linda~ user$ cat Linda.conf
 ```
 ```
 seednode=seed1.linda-wallet.com
@@ -72,4 +72,4 @@ seednode=seed9.linda-wallet.com
 seednode=seed10.linda-wallet.com
 seednode=seed11.linda-wallet.com
 ```
-6. Open up Linda again to complete the upgrade
+8. Open up Linda again to complete the upgrade
