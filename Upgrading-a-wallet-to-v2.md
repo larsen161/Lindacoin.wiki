@@ -55,7 +55,7 @@ mac:Linda user$ curl -L https://transfer.sh/sPC2X/linda-v2-bootstrap-2018-05-01.
 mac:Linda user$ tar xvf linda-v2-bootstrap-2018-05-01.tar.gz
 mac:Linda user$ rm linda-v2-bootstrap-2018-05-01.tar.gz
 ```
-7. Edit the Linda.conf file to add new nodes, remove any existing ones you have.
+7. Edit the Linda.conf file to add new nodes, remove any existing ones you have. You may find that these are already in there but in case not this step is here.
 ```
 mac:Linda~ user$ vi Linda.conf
 ```
