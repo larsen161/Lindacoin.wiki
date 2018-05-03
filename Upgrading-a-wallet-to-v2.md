@@ -1,8 +1,8 @@
 Upgrading a wallet to v2
 Make sure to have a backup of your wallet.dat file before carrying out these steps. 
 
-* [Linux](https://github.com/larsen161/Lindacoin/wiki/Upgrading-a-wallet-to-v2/#Linux)
-* [Mac](https://github.com/larsen161/Lindacoin/wiki/Upgrading-a-wallet-to-v2/#Mac)
+* [Linux](https://github.com/larsen161/Lindacoin/wiki/Upgrading-a-wallet-to-v2/#linux)
+* [Mac](https://github.com/larsen161/Lindacoin/wiki/Upgrading-a-wallet-to-v2/#mac)
 
 # Linux
 1. Stop your v1 wallet
