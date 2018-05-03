@@ -69,8 +69,9 @@ user@server:~$ vi ~/.Linda/masternode.conf
 `user@server:~$ Lindad`
 
 13. Start your Masternode, passing the passphrase at the end - **remember to use a space ahead of Lindad so that your passphrase is not saved to .bash_history**. A single quote is needed especially when you have special characters so they are escaped correctly.
-
-`user@server:~$  Lindad masternode start-many 'your-wallet-passphrase'`
+```
+user@server:~$  Lindad masternode start-many 'your-wallet-passphrase'
+```
 
 14. Check that there’s no errors. It should return masternode started remotely
 ```
