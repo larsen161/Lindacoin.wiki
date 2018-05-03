@@ -39,6 +39,11 @@ user@server:~$ Lindad masternode list | grep ip-you-are-looking-for
 user@server:~$ Lindad masternode list rank | grep ip-you-are-looking-for
 ```
 
+9. Backup your wallet from the remote server (assumes .ssh/config is configured) and place in your local home directly
+```
+user@server:~$ scp mymasternode:~/.Linda/wallet.dat ~/
+```
+
 Others...
 ```
 user@server:~$ Lindad listaddressgroupings
