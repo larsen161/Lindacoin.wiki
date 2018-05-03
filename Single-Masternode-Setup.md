@@ -28,7 +28,7 @@ user@server:~$  Lindad encryptwallet 'your-password-here'
 6. Start Lindad again and then your masternode
 ```
 user@server:~$ Lindad
-user@server:~$ Lindad masternode start 'your-wallet-passphrase'
+user@server:~$  Lindad masternode start 'your-wallet-passphrase'
 ```
 
 7. Check that it’s running as expected
