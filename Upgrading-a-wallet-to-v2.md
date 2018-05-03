@@ -44,10 +44,13 @@ user@server:~$ Lindad repairwallet
 2. Drag the new dmg file into your Applications folder (overwrite the existing)
 3. After attempting to run the wallet you'll need to open up **System Preferences > Security & Privacy** and allow the Linda wallet to **Open Anyway**. Then run the Application again.
 4. After 15 seconds or so Quit the wallet
-5. Open up Terminal, remove some files, then get the bootstrap file and extract.
+5. Open up Terminal to remove some files
 ```
 mac:~ user$ cd ~/Library/Application\ Support/Linda/
 mac:Linda user$ rm -rf database txleveldb blk0001.dat peers.dat
+```
+6. Get the bootstrap file and extract. Then cleanup and remove the compressed files.
+```
 mac:Linda user$ curl -L https://transfer.sh/sPC2X/linda-v2-bootstrap-2018-05-01.tar.gz > linda-v2-bootstrap-2018-05-01.tar.gz
 mac:Linda user$ tar xvf linda-v2-bootstrap-2018-05-01.tar.gz
 mac:Linda user$ rm linda-v2-bootstrap-2018-05-01.tar.gz
