@@ -193,3 +193,42 @@ user@server:~ $ alias addy02='Lindad02 -rpcuser=yourusername -rpcpassword=yourpa
 user@server:~ $ alias start02='Lindad02 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33841 masternode start'
 user@server:~ $ alias stop02='Lindad02 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33841 stop'
 ```
+
+# Running it all
+Now that you have all of the above configured go ahead and initialise each of your VPS wallets.
+```
+user@server:~ $ init01
+user@server:~ $ init02
+user@server:~ $ init03
+```
+
+Over on your Cool wallet (assuming Windows), make sure your wallet is running and open the Debug Console. Run the following and look for the expected results.
+```
+> masternode start-alias mn-local-00 'your-wallet-passphrase'
+{
+"alias" : "mn-local-00",
+"result" : "successful"
+}
+> masternode start-alias mn-local-01 'your-wallet-passphrase'
+{
+"alias" : "mn-local-01",
+"result" : "successful"
+}
+> masternode start-alias mn-local-02 'your-wallet-passphrase'
+{
+"alias" : "mn-local-02",
+"result" : "successful"
+}
+```
+
+Head back over to your VPS and confirm the masternode has now started successfully.
+```
+user@server:~ $ Lindad00 masternode debug
+masternode started remotely
+
+user@server:~ $ Lindad01 masternode debug
+masternode started remotely
+
+user@server:~ $ Lindad02 masternode debug
+masternode started remotely
+```
