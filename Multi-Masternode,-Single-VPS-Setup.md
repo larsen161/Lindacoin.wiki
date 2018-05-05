@@ -1,5 +1,15 @@
 # Introduction 
-The following is based on a server setup using [Vultr](https://www.vultr.com/?ref=7394984) and Ubuntu 16.04. Other VPS providers and OS configurations will be different.
+The following is based on a server setup using [Vultr](https://www.vultr.com/?ref=7394984) and Ubuntu 16.04. Other VPS providers and OS configurations will be different. I am running 3 wallets currently on the $5, 1024MB, 1vCPU instance.
+
+# Swapfile
+In order to give your instance more memory to work with a swap file will help. I've used a 3GB one and managing to run 3 concurrent wallets.
+```
+user@server:~ $ fallocate -l 3G /swapfile
+user@server:~ $ chmod 600 /swapfile
+user@server:~ $ mkswap /swapfile
+user@server:~ $ swapon /swapfile
+user@server:~ $ sudo echo -e "/swapfile none swap sw 0 0 \n" >> /etc/fstab
+```
 
 # Linda -datadir Configuration
 * Move your initial folder to align with general naming convention
