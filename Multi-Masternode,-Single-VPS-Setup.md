@@ -1,0 +1,181 @@
+# Introduction 
+The following is based on a server setup using [Vultr](https://www.vultr.com/?ref=7394984) and Ubuntu 16.04. Other VPS providers and OS configurations will be different.
+
+# Linda datadir Configuration
+* Move your initial folder to align with general naming convention
+* Optional: I've changed the wallet.dat file names to more easily keep track of them. 
+* Copy your data into new datadir locations (repeat more times as necessary).
+* Remove the copied wallet.dat files as these will need to be generated again.
+```
+user@server:~ $ mv .Linda .Lidnda00
+user@server:~ $ mv ~/.Linda00/wallet.dat ~/.Linda00/wallet00.dat
+user@server:~ $ cp -R .Linda00 .Linda01
+user@server:~ $ cp -R .Linda00 .Linda02
+user@server:~ $ rm ~/.Linda01/wallet.dat ~/.Linda02/wallet.dat
+```
+
+# Network Configuration
+**/etc/network/interfaces**
+* Keep adding new inet6 entries for as many IPv6 addresses as you require.
+* Initiate a Server Restart from the [Servers](https://my.vultr.com/) page once these edits are made.
+```
+auto ens3
+iface ens3 inet static
+    address 45.32.234.119
+    netmask 255.255.254.0
+    gateway 45.32.234.1
+    dns-nameservers 108.61.10.10
+    post-up ip route add 169.254.0.0/16 dev ens3
+
+iface ens3 inet6 static
+    address 2001:19f0:5001:1fbf:5400:01ff:fe7a:7a40
+    netmask 64
+    dns-nameservers 2001:19f0:300:1704::6
+
+iface ens3 inet6 static
+    address 2001:19f0:5001:1fbf:5400:01ff:fe7a:7a41
+    netmask 64
+    dns-nameservers 2001:19f0:300:1704::6
+
+iface ens3 inet6 static
+    address 2001:19f0:5001:1fbf:5400:01ff:fe7a:7a42
+    netmask 64
+    dns-nameservers 2001:19f0:300:1704::6
+
+iface ens3 inet6 static
+    address 2001:19f0:5001:1fbf:5400:01ff:fe7a:7a43
+    netmask 64
+    dns-nameservers 2001:19f0:300:1704::6
+
+iface ens3 inet6 static
+    address 2001:19f0:5001:1fbf:5400:01ff:fe7a:7a44
+    netmask 64
+    dns-nameservers 2001:19f0:300:1704::6
+```
+# Linda.conf Configuration
+## ~/.Linda00/Linda.conf
+
+* Where you see the first bind= use your own machines local IP address.
+* Replace the 2nd bind= and the masternodeaddr= with your own machines IPv6 address.
+* Replace masternodeprivkey= with the results of 'masternode genkey' from your Cool wallet.
+```
+#add your own rpcuser and rpcpassword values
+rpcuser=yourusername
+rpcpassword=yourpassword
+rpcport=33821
+
+rpcallowip=127.0.0.1
+server=1
+listen=0
+daemon=1
+logtimestamps=1
+maxconnections=128
+
+bind=10.0.0.1
+bind=[2001:19f0:5001:1fbf:5400:01ff:fe7a:7a40]:33820
+
+seednode=seed1.linda-wallet.com
+seednode=seed2.linda-wallet.com
+seednode=seed3.linda-wallet.com
+seednode=seed4.linda-wallet.com
+seednode=seed5.linda-wallet.com
+
+#add the value generated with 'masternode genkey'
+masternode=1
+masternodeaddr=[2001:19f0:5001:1fbf:5400:01ff:fe7a:7a40]:33820
+masternodeprivkey=ZjBlNTdlMDQyMTEyODEwNDM5MjZlNjM3MGM1MWQ0MDIwMmQzMjEx
+```
+
+## ~/.Linda01/Linda.conf
+* Notice the rpcport= value has changed
+* You'll point this instance to your first by using connect= and replacing with the local IP you used above
+* The bind= is your next IPv6 address. Use a [hex calculator](http://www.calculator.net/hex-calculator.html) to increment the last part of each address.
+```
+#add your own rpcuser and rpcpassword values
+rpcuser=myuser
+rpcpassword=mypassword
+rpcport=33831
+
+rpcallowip=127.0.0.1
+server=1
+listen=0
+daemon=1
+logtimestamps=1
+maxconnections=128
+
+bind=[2001:19f0:5001:1fbf:5400:01ff:fe7a:7a41]:33820
+
+connect=10.0.0.1
+
+#add the value generated with 'masternode genkey'
+masternode=1
+masternodeaddr=[2001:19f0:5001:1fbf:5400:01ff:fe7a:7a41]:33820
+masternodeprivkey=ZjBlNTdlMDQyMTEyODEwNDM5MjZlNjM3MGM1MWQ0MDIwMmQzMjEx
+```
+
+## ~/.Linda02/Linda.conf**
+* Notice the rpcport= value has changed again
+* Again, point this instance to your first by using connect= and replacing with the local IP you used above
+* The bind= is your next IPv6 address.
+```
+#add your own rpcuser and rpcpassword values
+rpcuser=myuser
+rpcpassword=mypassword
+rpcport=33841
+
+rpcallowip=127.0.0.1
+server=1
+listen=0
+daemon=1
+logtimestamps=1
+maxconnections=128
+
+bind=[2001:19f0:5001:1fbf:5400:01ff:fe7a:7a42]:33820
+
+connect=10.0.0.1
+
+#add the value generated with 'masternode genkey'
+masternode=1
+masternodeaddr=[2001:19f0:5001:1fbf:5400:01ff:fe7a:7a42]:33820
+masternodeprivkey=ZjBlNTdlMDQyMTEyODEwNDM5MjZlNjM3MGM1MWQ0MDIwMmQzMjEx
+```
+
+# masternode.conf Configuration
+Your masternode.conf file on your Cool wallet should look something like this.
+```
+mn-local-00 [2001:19f0:5001:1fbf:5400:01ff:fe7a:7a40]:33820 ZjBlNTdlMDQyMTEyODEwNDM5MjZlNjM3MGM1MWQ0MDIwMmQzMjEx ZDc2OTc3Njk3YmQ0YzcyZTQ5YWQ5MjY5NDhjNjVhZjNlZTRiNzczM2YyZmY5MGVm 1
+mn-local-01 [2001:19f0:5001:1fbf:5400:01ff:fe7a:7a41]:33820 ZjBlNTdlMDQyMTEyODEwNDM5MjZlNjM3MGM1MWQ0MDIwMmQzMjEx MDYxZjlhMzU2N2JmM2U2NjFlNWEyZDJmYWU0ZmVhMmYxNWU4OTI1NWI3OTE4ZmRi 1
+mn-local-02 [2001:19f0:5001:1fbf:5400:01ff:fe7a:7a42]:33820 ZjBlNTdlMDQyMTEyODEwNDM5MjZlNjM3MGM1MWQ0MDIwMmQzMjEx ZjYzYzc4ZTMxNTQzMzU1NzEyMWYwYzUyNGMyZDBmMjI0YjZkMmJjMDMxZjMyYTk3 1
+```
+
+# Alises
+Use these to make it easier to run commands against each wallet. You then just run the command before the = to execute what is to the right. The 2nd alias for each allows you to then run commands like normal. For example you could run `Lindad00 rapairwallet` if needed.
+
+**Lindad00**
+```
+user@server:~ $ alias init00='Lindad00 -datadir=/root/.Linda00 -wallet=wallet00.dat'
+user@server:~ $ alias Lindad00='Lindad00 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33821'
+user@server:~ $ alias getinfo00='Lindad00 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33821 getinfo'
+user@server:~ $ alias addy00='Lindad00 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33821 listreceivedbyaddress 0 true'
+user@server:~ $ alias start00='Lindad00 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33821 masternode start'
+user@server:~ $ alias stop00='Lindad00 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33821 stop'
+```
+**Lindad01**
+```
+user@server:~ $ alias init01='Lindad01 -datadir=/root/.Linda01 -wallet=wallet01.dat'
+user@server:~ $ alias Lindad01='Lindad01 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33831'
+user@server:~ $ alias getinfo01='Lindad01 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33831 getinfo'
+user@server:~ $ alias addy01='Lindad01 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33831 listreceivedbyaddress 0 true'
+user@server:~ $ alias start01='Lindad01 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33831 masternode start'
+user@server:~ $ alias stop01='Lindad01 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33831 stop'
+```
+
+**Lindad02**
+```
+user@server:~ $ alias init02='Lindad02 -datadir=/root/.Linda02 -wallet=wallet02.dat'
+user@server:~ $ alias Lindad02='Lindad02 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33841'
+user@server:~ $ alias getinfo02='Lindad02 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33841 getinfo'
+user@server:~ $ alias addy02='Lindad02 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33841 listreceivedbyaddress 0 true'
+user@server:~ $ alias start02='Lindad02 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33841 masternode start'
+user@server:~ $ alias stop02='Lindad02 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33841 stop'
+```
