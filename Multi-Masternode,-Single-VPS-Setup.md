@@ -27,6 +27,7 @@ user@server:~ $ rm ~/.Linda01/wallet00.dat ~/.Linda02/wallet00.dat
 # Network Configuration
 **/etc/network/interfaces**
 * Keep adding new inet6 entries for as many IPv6 addresses as you require.
+* Use a [hex calculator](http://www.calculator.net/hex-calculator.html) to increment the last part of each address.
 * Initiate a Server Restart from the [Servers](https://my.vultr.com/) page once these edits are made.
 ```
 auto ens3
@@ -112,7 +113,7 @@ masternodeprivkey=MTM0YzIzMDIwMjE0MjVmMWI4OWM2NTA1ZTM1MDM2MGUyMGI5Zjgx
 ## ~/.Linda01/Linda.conf
 * Notice the rpcport= value has changed.
 * You'll point this instance to your first by using connect= and replacing with the local IP you used above.
-* The bind= is your next IPv6 address. Use a [hex calculator](http://www.calculator.net/hex-calculator.html) to increment the last part of each address.
+* The bind= is your next IPv6 address.
 * Use another value from `masternode genkey` from your Cool wallet.
 ```
 #add your own rpcuser and rpcpassword values
