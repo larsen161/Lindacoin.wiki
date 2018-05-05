@@ -1,7 +1,7 @@
 # Introduction 
 The following is based on a server setup using [Vultr](https://www.vultr.com/?ref=7394984) and Ubuntu 16.04. Other VPS providers and OS configurations will be different.
 
-# Linda datadir Configuration
+# Linda -datadir Configuration
 * Move your initial folder to align with general naming convention
 * Optional: I've changed the wallet.dat file names to more easily keep track of them. 
 * Copy your data into new datadir locations (repeat more times as necessary).
