@@ -52,12 +52,25 @@ iface ens3 inet6 static
     netmask 64
     dns-nameservers 2001:19f0:300:1704::6
 ```
+# Masternode Genkey
+On your Cool wallet, you will need to create multiple values for each instance of the masternode outputs. Run `masternode genkey` from the Debug Console so you get 3 results.
+```
+> masternode genkey
+MTM0YzIzMDIwMjE0MjVmMWI4OWM2NTA1ZTM1MDM2MGUyMGI5Zjgx
+
+> masternode genkey
+ZjBlNTdlMDQyMTEyODEwNDM5MjZlNjM3MGM1MWQ0MDIwMmQzMjEx
+
+> masternode genkey
+NjU4MGM2N2Q4N2MyMTkxNzYzZWFhMzk4NzlkY2EyMDhkODViOGI4
+```
+
 # Linda.conf Configuration
 ## ~/.Linda00/Linda.conf
 
 * Where you see the first bind= use your own machines local IP address.
 * Replace the 2nd bind= and the masternodeaddr= with your own machines IPv6 address.
-* Replace masternodeprivkey= with the results of 'masternode genkey' from your Cool wallet.
+* Replace masternodeprivkey= with the first result for 'masternode genkey' from your Cool wallet.
 ```
 #add your own rpcuser and rpcpassword values
 rpcuser=yourusername
@@ -83,13 +96,14 @@ seednode=seed5.linda-wallet.com
 #add the value generated with 'masternode genkey'
 masternode=1
 masternodeaddr=[2001:19f0:5001:1fbf:5400:01ff:fe7a:7a40]:33820
-masternodeprivkey=ZjBlNTdlMDQyMTEyODEwNDM5MjZlNjM3MGM1MWQ0MDIwMmQzMjEx
+masternodeprivkey=MTM0YzIzMDIwMjE0MjVmMWI4OWM2NTA1ZTM1MDM2MGUyMGI5Zjgx
 ```
 
 ## ~/.Linda01/Linda.conf
-* Notice the rpcport= value has changed
-* You'll point this instance to your first by using connect= and replacing with the local IP you used above
+* Notice the rpcport= value has changed.
+* You'll point this instance to your first by using connect= and replacing with the local IP you used above.
 * The bind= is your next IPv6 address. Use a [hex calculator](http://www.calculator.net/hex-calculator.html) to increment the last part of each address.
+* Use another value from `masternode genkey` from your Cool wallet.
 ```
 #add your own rpcuser and rpcpassword values
 rpcuser=myuser
@@ -103,13 +117,13 @@ daemon=1
 logtimestamps=1
 maxconnections=128
 
-bind=[2001:19f0:5001:1fbf:5400:01ff:fe7a:7a41]:33820
+bind=[2001:19f0:5001:1fbf:5400:01ff:fe7a:7a41]:33830
 
 connect=10.0.0.1
 
 #add the value generated with 'masternode genkey'
 masternode=1
-masternodeaddr=[2001:19f0:5001:1fbf:5400:01ff:fe7a:7a41]:33820
+masternodeaddr=[2001:19f0:5001:1fbf:5400:01ff:fe7a:7a41]:33830
 masternodeprivkey=ZjBlNTdlMDQyMTEyODEwNDM5MjZlNjM3MGM1MWQ0MDIwMmQzMjEx
 ```
 
@@ -130,22 +144,22 @@ daemon=1
 logtimestamps=1
 maxconnections=128
 
-bind=[2001:19f0:5001:1fbf:5400:01ff:fe7a:7a42]:33820
+bind=[2001:19f0:5001:1fbf:5400:01ff:fe7a:7a42]:33840
 
 connect=10.0.0.1
 
 #add the value generated with 'masternode genkey'
 masternode=1
-masternodeaddr=[2001:19f0:5001:1fbf:5400:01ff:fe7a:7a42]:33820
-masternodeprivkey=ZjBlNTdlMDQyMTEyODEwNDM5MjZlNjM3MGM1MWQ0MDIwMmQzMjEx
+masternodeaddr=[2001:19f0:5001:1fbf:5400:01ff:fe7a:7a42]:33840
+masternodeprivkey=NjU4MGM2N2Q4N2MyMTkxNzYzZWFhMzk4NzlkY2EyMDhkODViOGI4
 ```
 
 # masternode.conf Configuration
 Your masternode.conf file on your Cool wallet should look something like this.
 ```
-mn-local-00 [2001:19f0:5001:1fbf:5400:01ff:fe7a:7a40]:33820 ZjBlNTdlMDQyMTEyODEwNDM5MjZlNjM3MGM1MWQ0MDIwMmQzMjEx ZDc2OTc3Njk3YmQ0YzcyZTQ5YWQ5MjY5NDhjNjVhZjNlZTRiNzczM2YyZmY5MGVm 1
-mn-local-01 [2001:19f0:5001:1fbf:5400:01ff:fe7a:7a41]:33820 ZjBlNTdlMDQyMTEyODEwNDM5MjZlNjM3MGM1MWQ0MDIwMmQzMjEx MDYxZjlhMzU2N2JmM2U2NjFlNWEyZDJmYWU0ZmVhMmYxNWU4OTI1NWI3OTE4ZmRi 1
-mn-local-02 [2001:19f0:5001:1fbf:5400:01ff:fe7a:7a42]:33820 ZjBlNTdlMDQyMTEyODEwNDM5MjZlNjM3MGM1MWQ0MDIwMmQzMjEx ZjYzYzc4ZTMxNTQzMzU1NzEyMWYwYzUyNGMyZDBmMjI0YjZkMmJjMDMxZjMyYTk3 1
+mn-local-00 [2001:19f0:5001:1fbf:5400:01ff:fe7a:7a40]:33820 MTM0YzIzMDIwMjE0MjVmMWI4OWM2NTA1ZTM1MDM2MGUyMGI5Zjgx ZDc2OTc3Njk3YmQ0YzcyZTQ5YWQ5MjY5NDhjNjVhZjNlZTRiNzczM2YyZmY5MGVm 1
+mn-local-01 [2001:19f0:5001:1fbf:5400:01ff:fe7a:7a41]:33830 ZjBlNTdlMDQyMTEyODEwNDM5MjZlNjM3MGM1MWQ0MDIwMmQzMjEx MDYxZjlhMzU2N2JmM2U2NjFlNWEyZDJmYWU0ZmVhMmYxNWU4OTI1NWI3OTE4ZmRi 1
+mn-local-02 [2001:19f0:5001:1fbf:5400:01ff:fe7a:7a42]:33840 NjU4MGM2N2Q4N2MyMTkxNzYzZWFhMzk4NzlkY2EyMDhkODViOGI4 ZjYzYzc4ZTMxNTQzMzU1NzEyMWYwYzUyNGMyZDBmMjI0YjZkMmJjMDMxZjMyYTk3 1
 ```
 
 # Alises
