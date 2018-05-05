@@ -17,7 +17,7 @@ user@server:~ $ sudo echo -e "/swapfile none swap sw 0 0 \n" >> /etc/fstab
 * Copy your data into new datadir locations (repeat more times as necessary).
 * Remove the copied wallet.dat files as these will need to be generated again.
 ```
-user@server:~ $ mv .Linda .Lidnda00
+user@server:~ $ mv .Linda .Linda00
 user@server:~ $ mv ~/.Linda00/wallet.dat ~/.Linda00/wallet00.dat
 user@server:~ $ cp -R .Linda00 .Linda01
 user@server:~ $ cp -R .Linda00 .Linda02
