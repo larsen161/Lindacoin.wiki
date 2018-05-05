@@ -21,7 +21,7 @@ user@server:~ $ mv .Linda .Linda00
 user@server:~ $ mv ~/.Linda00/wallet.dat ~/.Linda00/wallet00.dat
 user@server:~ $ cp -R .Linda00 .Linda01
 user@server:~ $ cp -R .Linda00 .Linda02
-user@server:~ $ rm ~/.Linda01/wallet.dat ~/.Linda02/wallet.dat
+user@server:~ $ rm ~/.Linda01/wallet00.dat ~/.Linda02/wallet00.dat
 ```
 
 # Network Configuration
