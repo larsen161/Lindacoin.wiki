@@ -23,7 +23,12 @@ user@server:~ $ cp -R .Linda00 .Linda01
 user@server:~ $ cp -R .Linda00 .Linda02
 user@server:~ $ rm ~/.Linda01/wallet00.dat ~/.Linda02/wallet00.dat
 ```
-
+# Lindad Configuration
+```
+user@server:~ $ sudo mv /usr/local/bin/Lindad /usr/local/bin/Lindad00
+user@server:~ $ sudo cp /usr/local/bin/Lindad00 /usr/local/bin/Lindad01
+user@server:~ $ sudo cp /usr/local/bin/Lindad00 /usr/local/bin/Lindad02
+```
 # Network Configuration
 **/etc/network/interfaces**
 * Keep adding new inet6 entries for as many IPv6 addresses as you require.
