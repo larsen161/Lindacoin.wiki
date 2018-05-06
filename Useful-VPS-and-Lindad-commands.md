@@ -51,3 +51,9 @@ user@server:~$ scp mymasternode:~/.Linda/wallet.dat ~/
 user@server:~$ history
 user@server:~$ history -d 10
 ```
+## iptables
+* List your rules by line
+```
+user@server:~$ sudo iptables -L --line-numbers
+```
+* 
