@@ -93,8 +93,8 @@ NjU4MGM2N2Q4N2MyMTkxNzYzZWFhMzk4NzlkY2EyMDhkODViOGI4
 rpcuser=yourusername
 rpcpassword=yourpassword
 rpcport=33821
-
 rpcallowip=127.0.0.1
+
 server=1
 listen=1
 daemon=1
