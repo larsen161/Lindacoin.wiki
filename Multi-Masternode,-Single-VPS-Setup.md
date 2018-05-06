@@ -57,16 +57,6 @@ iface ens3 inet6 static
     address 2001:19f0:5001:1fbf:5400:01ff:fe7a:7a42
     netmask 64
     dns-nameservers 2001:19f0:300:1704::6
-
-iface ens3 inet6 static
-    address 2001:19f0:5001:1fbf:5400:01ff:fe7a:7a43
-    netmask 64
-    dns-nameservers 2001:19f0:300:1704::6
-
-iface ens3 inet6 static
-    address 2001:19f0:5001:1fbf:5400:01ff:fe7a:7a44
-    netmask 64
-    dns-nameservers 2001:19f0:300:1704::6
 ```
 # Masternode Genkey
 On your Cool wallet, you will need to create multiple values for each instance of the masternode outputs. Run `masternode genkey` from the Debug Console so you get 3 results.
