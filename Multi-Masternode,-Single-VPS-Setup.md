@@ -245,3 +245,13 @@ masternode started remotely
 user@server:~ $ Lindad02 masternode debug
 masternode started remotely
 ```
+
+# Troubleshooting
+`Missing masternode input, please look at the documentation for instructions on masternode creation`
+
+If your masternode returns this when running 'masternode debug' then you might have missed a parameter in your Linda.conf file or the blocks haven't updated.
+Check the following
+```
+user@server:~ $ LindadXX getinfo | grep blocks
+user@server:~ $ vi ~/.LindadXX/Linda.conf
+```
