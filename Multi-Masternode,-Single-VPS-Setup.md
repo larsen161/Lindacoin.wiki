@@ -84,6 +84,7 @@ NjU4MGM2N2Q4N2MyMTkxNzYzZWFhMzk4NzlkY2EyMDhkODViOGI4
 # Linda.conf Configuration
 ## ~/.Linda00/Linda.conf
 
+* Only your first instance should have Listen=1
 * Where you see the first bind= use your own machines local IP address.
 * Replace the 2nd bind= and the masternodeaddr= with your own machines IPv6 address.
 * Replace masternodeprivkey= with the first result for 'masternode genkey' from your Cool wallet.
@@ -95,7 +96,7 @@ rpcport=33821
 
 rpcallowip=127.0.0.1
 server=1
-listen=0
+listen=1
 daemon=1
 logtimestamps=1
 maxconnections=128
