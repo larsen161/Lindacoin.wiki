@@ -178,36 +178,33 @@ mn-local-01 [2001:19f0:5001:1fbf:5400:01ff:fe7a:7a41]:33830 ZjBlNTdlMDQyMTEyODEw
 mn-local-02 [2001:19f0:5001:1fbf:5400:01ff:fe7a:7a42]:33840 NjU4MGM2N2Q4N2MyMTkxNzYzZWFhMzk4NzlkY2EyMDhkODViOGI4 ZjYzYzc4ZTMxNTQzMzU1NzEyMWYwYzUyNGMyZDBmMjI0YjZkMmJjMDMxZjMyYTk3 1
 ```
 
-# Alises
+# .bashrc Alises
 Use these to make it easier to run commands against each wallet. You then just run the command before the = to execute what is to the right. The 2nd alias for each allows you to then run commands like normal. For example you could run `Lindad00 rapairwallet` if needed.
 
-**Lindad00**
 ```
-user@server:~ $ alias init00='Lindad00 -datadir=/root/.Linda00 -wallet=wallet00.dat'
-user@server:~ $ alias Lindad00='Lindad00 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33821'
-user@server:~ $ alias getinfo00='Lindad00 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33821 getinfo'
-user@server:~ $ alias addy00='Lindad00 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33821 listreceivedbyaddress 0 true'
-user@server:~ $ alias start00='Lindad00 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33821 masternode start'
-user@server:~ $ alias stop00='Lindad00 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33821 stop'
-```
-**Lindad01**
-```
-user@server:~ $ alias init01='Lindad01 -datadir=/root/.Linda01 -wallet=wallet01.dat'
-user@server:~ $ alias Lindad01='Lindad01 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33831'
-user@server:~ $ alias getinfo01='Lindad01 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33831 getinfo'
-user@server:~ $ alias addy01='Lindad01 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33831 listreceivedbyaddress 0 true'
-user@server:~ $ alias start01='Lindad01 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33831 masternode start'
-user@server:~ $ alias stop01='Lindad01 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33831 stop'
-```
+# Lindad00
+alias init00='Lindad00 -datadir=/root/.Linda00 -wallet=wallet00.dat'
+alias Lindad00='Lindad00 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33821'
+alias getinfo00='Lindad00 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33821 getinfo'
+alias addy00='Lindad00 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33821 listreceivedbyaddress 0 true'
+alias start00='Lindad00 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33821 masternode start'
+alias stop00='Lindad00 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33821 stop'
 
-**Lindad02**
-```
-user@server:~ $ alias init02='Lindad02 -datadir=/root/.Linda02 -wallet=wallet02.dat'
-user@server:~ $ alias Lindad02='Lindad02 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33841'
-user@server:~ $ alias getinfo02='Lindad02 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33841 getinfo'
-user@server:~ $ alias addy02='Lindad02 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33841 listreceivedbyaddress 0 true'
-user@server:~ $ alias start02='Lindad02 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33841 masternode start'
-user@server:~ $ alias stop02='Lindad02 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33841 stop'
+# Lindad01
+alias init01='Lindad01 -datadir=/root/.Linda01 -wallet=wallet01.dat'
+alias Lindad01='Lindad01 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33831'
+alias getinfo01='Lindad01 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33831 getinfo'
+alias addy01='Lindad01 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33831 listreceivedbyaddress 0 true'
+alias start01='Lindad01 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33831 masternode start'
+alias stop01='Lindad01 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33831 stop'
+
+# Lindad02
+alias init02='Lindad02 -datadir=/root/.Linda02 -wallet=wallet02.dat'
+alias Lindad02='Lindad02 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33841'
+alias getinfo02='Lindad02 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33841 getinfo'
+alias addy02='Lindad02 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33841 listreceivedbyaddress 0 true'
+alias start02='Lindad02 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33841 masternode start'
+alias stop02='Lindad02 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33841 stop'
 ```
 
 # Running it all
