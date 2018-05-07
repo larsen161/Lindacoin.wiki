@@ -169,8 +169,8 @@ mn-local-01 [2001:19f0:5001:1fbf:5400:01ff:fe7a:7a41]:33830 ZjBlNTdlMDQyMTEyODEw
 mn-local-02 [2001:19f0:5001:1fbf:5400:01ff:fe7a:7a42]:33840 NjU4MGM2N2Q4N2MyMTkxNzYzZWFhMzk4NzlkY2EyMDhkODViOGI4 ZjYzYzc4ZTMxNTQzMzU1NzEyMWYwYzUyNGMyZDBmMjI0YjZkMmJjMDMxZjMyYTk3 1
 ```
 
-# .bashrc Alises
-Use these to make it easier to run commands against each wallet. You then just run the command before the = to execute what is to the right. The 2nd alias for each allows you to then run commands like normal. For example you could run `Lindad00 rapairwallet` if needed.
+# .bash_alises
+Add these to your `~/.bash_aliases` file and use them to make it easier to run commands against each wallet. You then just run the command before the = to execute what is to the right. The 2nd alias for each allows you to then run commands like normal. For example you could run `Lindad00 rapairwallet` if needed.
 
 ```
 # Lindad00
@@ -240,8 +240,8 @@ masternode started remotely
 # Troubleshooting
 `Missing masternode input, please look at the documentation for instructions on masternode creation`
 
-If your masternode returns this when running 'masternode debug' then you might have missed a parameter in your Linda.conf file or the blocks haven't updated.
-Check the following
+If your masternode returns this when running 'masternode debug' it's very likely the blocks haven't updated.
+Otherwise, you might have missed a parameter in your Linda.conf file, check the following
 ```
 user@server:~ $ LindadXX getinfo | grep blocks
 user@server:~ $ vi ~/.LindadXX/Linda.conf
