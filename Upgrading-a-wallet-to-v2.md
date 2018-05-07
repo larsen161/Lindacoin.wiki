@@ -76,7 +76,15 @@ seednode=seed11.linda-wallet.com
 8. Open up Linda again to complete the upgrade
 
 # Windows
-**INCOMPLETE**
-1. Download the new Windows client
-2. Bootstrap to the new blockchain by downloading [linda-v2-bootstrap-2018-05-05.tar.gz](https://transfer.sh/PfkAN/linda-v2-bootstrap-2018-05-05.tar.gz)
-3. Extract the files to `%AppData%\Linda`
+1. Download the latest [Windows client](https://github.com/Lindacoin/Linda/releases)
+2. Bootstrap to the new blockchain by downloading [linda-v2-bootstrap-2018-05-07.tar.gz](https://transfer.sh/bqhDi/linda-v2-bootstrap-2018-05-07.tar.gz)
+4. Navigate via Windows Explorer to %AppData%\Linda
+    * Delete the following folders and files
+```
+database
+txleveldb
+blk0001.dat
+peers.dat
+``` 
+4. Extract the files to `%AppData%\Linda`
+5. Run the Linda exe and wait for the wallet to sync fully
