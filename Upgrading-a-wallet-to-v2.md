@@ -80,6 +80,7 @@ seednode=seed11.linda-wallet.com
 2. Bootstrap to the new blockchain by downloading [linda-v2-bootstrap-2018-05-07.tar.gz](https://transfer.sh/bqhDi/linda-v2-bootstrap-2018-05-07.tar.gz)
 4. Navigate via Windows Explorer to %AppData%\Linda
     * Delete the following folders and files
+    * Quick video of bootstrapping on Windows - [YouTube](https://youtu.be/P6wnRNgn0jk)
 ```
 database
 txleveldb
