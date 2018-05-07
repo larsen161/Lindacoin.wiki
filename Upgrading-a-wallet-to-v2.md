@@ -29,8 +29,8 @@ user@server:~$ tar -xzvf Unix.Lindad.v2.0.0.1g.tar.gz -C /usr/local/bin/
 ```
 user@server:~/Linda/src$ cd ~/.Linda
 user@server:~/.Linda$ rm -rf database txleveldb blk0001.dat peers.dat
-user@server:~/.Linda$ wget https://transfer.sh/N4OpZ/linda-v2-bootstrap-2018-05-03.tar.gz
-user@server:~/.Linda$ tar xvf linda-v2-bootstrap-2018-05-03.tar.gz
+user@server:~/.Linda$ wget https://transfer.sh/bqhDi/linda-v2-bootstrap-2018-05-07.tar.gz
+user@server:~/.Linda$ tar xvf linda-v2-bootstrap-2018-05-05.tar.gz
 ```
 6. Startup your new Linda wallet
 ```
@@ -51,9 +51,9 @@ mac:Linda user$ rm -rf database txleveldb blk0001.dat peers.dat
 ```
 6. Get the bootstrap file and extract. Then cleanup and remove the compressed files.
 ```
-mac:Linda user$ curl -L https://transfer.sh/N4OpZ/linda-v2-bootstrap-2018-05-03.tar.gz > linda-v2-bootstrap-2018-05-03.tar.gz
-mac:Linda user$ tar xvf linda-v2-bootstrap-2018-05-03.tar.gz
-mac:Linda user$ rm linda-v2-bootstrap-2018-05-03.tar.gz
+mac:Linda user$ curl -L https://transfer.sh/bqhDi/linda-v2-bootstrap-2018-05-07.tar.gz > bootstrap.tar.gz
+mac:Linda user$ tar xvf bootstrap.tar.gz
+mac:Linda user$ rm bootstrap.tar.gz
 ```
 7. Make sure you see these in the Linda.conf file, adding them if necessary by changing **cat** to **nano**
 ```
