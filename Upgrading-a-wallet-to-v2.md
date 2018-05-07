@@ -73,3 +73,8 @@ seednode=seed10.linda-wallet.com
 seednode=seed11.linda-wallet.com
 ```
 8. Open up Linda again to complete the upgrade
+
+# Windows
+1. Download the new Windows client
+2. Bootstrap to the new blockchain by downloading [linda-v2-bootstrap-2018-05-05.tar.gz](https://transfer.sh/PfkAN/linda-v2-bootstrap-2018-05-05.tar.gz)
+3. Extract the files to `%AppData%\Linda`
