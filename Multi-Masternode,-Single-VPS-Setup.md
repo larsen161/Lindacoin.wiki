@@ -30,6 +30,8 @@ user@server:~ $ sudo cp /usr/local/bin/Lindad00 /usr/local/bin/Lindad01
 user@server:~ $ sudo cp /usr/local/bin/Lindad00 /usr/local/bin/Lindad02
 ```
 # Network Configuration
+If you run multiple servers, you can benefit from running them in the same region so that you can speed up block sync time and reduct data transfer costs. When you create your 2nd server, ~/.Linda00/Linda.conf can connect directly to the the same local IP of your first server.
+
 **/etc/network/interfaces**
 * Keep adding new inet6 entries for as many IPv6 addresses as you require.
 * Use a [hex calculator](http://www.calculator.net/hex-calculator.html) to increment the last part of each address.
