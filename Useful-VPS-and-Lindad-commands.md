@@ -42,14 +42,22 @@ user@server:~$ Lindad listaddressgroupings
 ```
 
 # VPS
-* Backup your wallet from the remote server (assumes [.ssh/config is configured](https://nerderati.com/2011/03/17/simplify-your-life-with-an-ssh-config-file/)) and place in your local home directly
-```
-user@server:~$ scp mymasternode:~/.Linda/wallet.dat ~/
-```
-* If you ever forget to add an initial space to a command with your walletpassphrase this can help remove it from history before being written to .bash_history. Use the first commend to find which entry to delete then the 2nd to delete that entry.
+* If you ever forget to add an initial space to a command with your walletpassphrase this can help remove it from history before being written to .bash_history.
+    * Use the first commend to find which entry to delete
+    * Then the 2nd to delete that entry. 
+    * The last one just clears your entire history.
+    * Edit your .bash_history and remove any entries
+    * Finally, delete your entire .bash_history
 ```
 user@server:~$ history
 user@server:~$ history -d 10
+user@server:~$ history -c
+user@server:~$ vi ~/.bash_history
+user@server:~$ cat /dev/null > ~/.bash_history
+```
+* Backup your wallet from the remote server (assumes [.ssh/config is configured](https://nerderati.com/2011/03/17/simplify-your-life-with-an-ssh-config-file/)) and place in your local home directly
+```
+user@server:~$ scp mymasternode:~/.Linda/wallet.dat ~/
 ```
 ## iptables
 * List your rules by line
