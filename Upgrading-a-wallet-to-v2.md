@@ -23,12 +23,12 @@ user@server:~/.Linda$ rm -rf database txleveldb blk0001.dat peers.dat
 user@server:~/.Linda$ wget https://transfer.sh/bqhDi/linda-v2-bootstrap-2018-05-07.tar.gz
 user@server:~/.Linda$ tar xvf linda-v2-bootstrap-2018-05-05.tar.gz
 ```
-5. Startup your new Linda wallet
+4. Startup your new Linda wallet. Check the version and balance. Repair the wallet. Check balance again.
 ```
 user@server:~$ Lindad -daemon 
 user@server:~$ Lindad getinfo
-user@server:~$ Lindad 
 user@server:~$ Lindad repairwallet
+user@server:~$ Lindad getinfo
 ```
 # Mac
 1. Get the unofficial Mac client - [Google Drive Link](https://drive.google.com/open?id=1C_9CZJYJirTw5DDLND6FSul-uQjEx7lg)
