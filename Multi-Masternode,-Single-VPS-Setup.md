@@ -187,7 +187,7 @@ alias init00='Lindad00 -datadir=/root/.Linda00 -wallet=wallet00.dat'
 alias Lindad00='Lindad00 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33821'
 alias getinfo00='Lindad00 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33821 getinfo'
 alias addy00='Lindad00 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33821 listreceivedbyaddress 0 true'
-alias start00='Lindad00 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33821 masternode start'
+alias debug00='Lindad00 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33821 masternode debug'
 alias stop00='Lindad00 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33821 stop'
 
 # Lindad01
@@ -195,7 +195,7 @@ alias init01='Lindad01 -datadir=/root/.Linda01 -wallet=wallet01.dat'
 alias Lindad01='Lindad01 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33831'
 alias getinfo01='Lindad01 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33831 getinfo'
 alias addy01='Lindad01 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33831 listreceivedbyaddress 0 true'
-alias start01='Lindad01 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33831 masternode start'
+alias debug01='Lindad01 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33831 masternode debug'
 alias stop01='Lindad01 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33831 stop'
 
 # Lindad02
@@ -203,7 +203,7 @@ alias init02='Lindad02 -datadir=/root/.Linda02 -wallet=wallet02.dat'
 alias Lindad02='Lindad02 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33841'
 alias getinfo02='Lindad02 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33841 getinfo'
 alias addy02='Lindad02 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33841 listreceivedbyaddress 0 true'
-alias start02='Lindad02 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33841 masternode start'
+alias debug02='Lindad02 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33841 masternode debug'
 alias stop02='Lindad02 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=33841 stop'
 ```
 
