@@ -19,7 +19,7 @@ user@server:~$ Lindad masternode list lastseen | sed 's/^/echo "/; s/([0-9]{10})
 
 * Change the account name of an address you have. (I've noticed this also creates a new address)
 ```
-user@server:~$ Lindad setaccount an-address-of-yours new-accountname
+user@server:~$ Lindad setaccount <an-address-of-yours> <new-accountname>
 ```
 
 * List all your wallets addresses
@@ -28,12 +28,12 @@ user@server:~$ Lindad listreceivedbyaddress 0 true
 ```
 * Find if your server by IP if it's on the masternode list
 ```
-user@server:~$ Lindad masternode list | grep ip-you-are-looking-for
+user@server:~$ Lindad masternode list | grep <ip-you-are-looking-for>
 ```
 
 * Find the ranking of a masternode
 ```
-user@server:~$ Lindad masternode list rank | grep ip-you-are-looking-for
+user@server:~$ Lindad masternode list rank | grep <ip-you-are-looking-for>
 ```
 
 Others...
