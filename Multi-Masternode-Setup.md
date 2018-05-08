@@ -1,6 +1,6 @@
 The following guide is the setup I've used to run multiple masternodes all within the same wallet and in a single VPS server. 
 
-**Data after 13 days (2018-04-16 to 2018-04-29) has confirmed a 95.8% annual return across 8,000,000 coins. I have seen that the majority of the rewards have been attributed to just one of the masternodes. The overall figures work out though so this could just to be a quirk of the setup. Or, this could mean that some of the MNs are not returning correctly. This will be updated as more data comes in.**
+**Data after 13 days (2018-04-16 to 2018-05-08) has confirmed a 95.8% annual return across 8,000,000 coins. I have seen that the majority of the rewards have been attributed to just one of the masternodes. The overall figures work out though so this could just to be a quirk of the setup. Or, this could mean that some of the MNs are not returning correctly. This will be updated as more data comes in.**
 
 1. Make sure Lindad is running
 
