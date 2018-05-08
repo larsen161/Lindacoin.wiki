@@ -21,7 +21,7 @@ user@server:~$ tar -xvf Unix.Lindad.v2.0.0.1g.tar.gz -C /usr/local/bin/
 user@server:~$ cd ~/.Linda
 user@server:~/.Linda$ rm -rf database txleveldb blk0001.dat peers.dat
 user@server:~/.Linda$ wget https://transfer.sh/bqhDi/linda-v2-bootstrap-2018-05-07.tar.gz
-user@server:~/.Linda$ tar -xvf linda-v2-bootstrap-2018-05-05.tar.gz
+user@server:~/.Linda$ tar -xvf linda-v2-bootstrap-2018-05-07.tar.gz
 ```
 4. Startup your new Linda wallet. Check the version and balance. Repair the wallet. Check balance again.
 ```
