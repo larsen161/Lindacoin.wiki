@@ -1,8 +1,8 @@
-* [Introduction](https://github.com/larsen161/Lindacoin/wiki#introduction)
-* [Before you start](https://github.com/larsen161/Lindacoin/wiki#before-you-start)
-* [Cool wallet setup](https://github.com/larsen161/Lindacoin/wiki#cool-wallet-setup)
-* [Hot wallet setup](https://github.com/larsen161/Lindacoin/wiki#hot-wallet-setup)
-* [Finalising the configuration](https://github.com/larsen161/Lindacoin/wiki#finalising-the-configuration)
+* [Introduction](https://github.com/larsen161/Lindacoin/wiki/Lindacoin-Hot-Cool-Masternode-Setup-Guide#introduction)
+* [Before you start](https://github.com/larsen161/Lindacoin/wiki/Lindacoin-Hot-Cool-Masternode-Setup-Guide#before-you-start)
+* [Cool wallet setup](https://github.com/larsen161/Lindacoin/wiki/Lindacoin-Hot-Cool-Masternode-Setup-Guide#cool-wallet-setup)
+* [Hot wallet setup](https://github.com/larsen161/Lindacoin/wiki/Lindacoin-Hot-Cool-Masternode-Setup-Guide#hot-wallet-setup)
+* [Finalising the configuration](https://github.com/larsen161/Lindacoin/wiki/Lindacoin-Hot-Cool-Masternode-Setup-Guide#finalising-the-configuration)
 
 # Introduction
 This detailed guide is a forked version from the initial one made by [NerdyUser](https://github.com/NerdyUser) for the Linda community. **It contains security enhancements, deploys a Linda.conf file and automatic bootstraping of your instance.** If you need any help, feel free to join us on Discord: https://discord.gg/SHNjQBv
