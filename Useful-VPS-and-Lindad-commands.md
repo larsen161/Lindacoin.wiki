@@ -59,6 +59,13 @@ user@server:~$ cat /dev/null > ~/.bash_history
 ```
 user@server:~$ scp mymasternode:~/.Linda/wallet.dat ~/
 ```
+* Resize your swap file
+```
+root@server:~$ swapoff -a
+root@server:~$ dd if=/dev/zero of=/swapfile bs=1M count=3102
+root@server:~$ mkswap /swapfile
+root@server:~$ swapon /swapfile
+```
 ## iptables
 * List your rules by line
 ```
