@@ -20,7 +20,7 @@ Some of these providers also supply dedicated hosting.
 * [OVH](https://www.ovh.com/world/vps/vps-ssd.xml)
 
 # Dedicated Providers
-* [AWS](https://aws.amazon.com/) (1 yrFree Tier)
+* [AWS](https://aws.amazon.com/) (1 yr Free Tier)
 * [GCP](https://cloud.google.com/free/) ($300 credit, + Always Free Tier)
 * [Azure](https://azure.microsoft.com/en-gb/free/) ($200 credit)
 * [Wholesaleinternet](https://www.wholesaleinternet.net/dedicated/)
