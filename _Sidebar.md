@@ -1,4 +1,4 @@
-* [Single Masternode Setup](https://github.com/larsen161/Lindacoin/wiki/Single-Masternode-Setup)
+* [Hot VPS Masternode Setup](https://github.com/larsen161/Lindacoin/wiki/Hot-Wallet-VPS-Masternode-Setup)
 * [Hot Cool Masternode Setup](https://github.com/larsen161/Lindacoin/wiki/Lindacoin-Hot-Cool-Masternode-Setup-Guide)
 * [Multi Masternode Setup (single wallet)](https://github.com/larsen161/Lindacoin/wiki/Multi-Masternode-Setup)
 * [Multi Masternode Setup (single vps)](https://github.com/larsen161/Lindacoin/wiki/Multi-Masternode,-Single-VPS-Setup)
