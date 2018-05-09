@@ -5,3 +5,25 @@
 
 # Introduction
 The following is a collection of information regarding the [Lindacoin](https://lindacoin.com/) project primarily focused on using the wallet on Linux.
+
+# VPS Providers
+Some of these providers also supply dedicated hosting.
+[Digital Ocean](https://m.do.co/c/4c263af301cf) ($10 credit with this link)
+[Linode](https://www.linode.com/pricing)
+[Quadranet] https://www.quadranet.com/infracloud (accepts BTC, LTC, ETH)
+[Hostodo](https://hostodo.com/cloud.html)
+[Virmach](https://billing.virmach.com/aff.php?aff=4371)
+[Ramnode](https://ramnode.com/vps.php)
+[Wholesaleinternet] https://www.wholesaleinternet.net/vps/)
+[Kimsufi](https://www.kimsufi.com/us/en/vps-ssd.xml)
+[OVH] https://www.ovh.com/world/vps/vps-ssd.xml)
+[Vultr](https://www.vultr.com/?ref=7394984) ($10 credit with this link)
+
+# Dedicated Providers
+[AWS](https://aws.amazon.com/) (1 yrFree Tier)
+[GCP](https://cloud.google.com/free/) ($300 credit, + Always Free Tier)
+[Azure](https://azure.microsoft.com/en-gb/free/) ($200 credit)
+[Wholesaleinternet](https://www.wholesaleinternet.net/dedicated/)
+[Kimsufi](https://www.kimsufi.com/us/en/servers.xml)
+[BuyVM](https://buyvm.net/kvm-dedicated-server-slices) (accepts BTC, LTC, BCH, ETH)
+[Hosthatch](https://hosthatch.com/ssd-vps)
