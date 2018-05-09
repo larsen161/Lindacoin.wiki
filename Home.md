@@ -25,7 +25,5 @@ Some of these providers also supply dedicated hosting.
 * [AWS](https://aws.amazon.com/) (1 yr Free Tier)
 * [GCP](https://cloud.google.com/free/) ($300 credit, + Always Free Tier)
 * [Azure](https://azure.microsoft.com/en-gb/free/) ($200 credit)
-* [Wholesaleinternet](https://www.wholesaleinternet.net/dedicated/)
-* [Kimsufi](https://www.kimsufi.com/us/en/servers.xml)
 * [BuyVM](https://buyvm.net/kvm-dedicated-server-slices) (accepts BTC, LTC, BCH, ETH)
 * [Hosthatch](https://hosthatch.com/ssd-vps)
