@@ -38,13 +38,19 @@ After clicking into your server head to **Settings > IPv4 > Public Network**
 ## Enable IPv6
 Head to Settings > IPv6
 
-## Network Adapter on Server
-**/etc/network/interfaces**
+## Edit Network Adapter
 * Get a sample configuration by heading to the link under **Settings > IPv4 > Public Network > networking configuration**
+* Edit the following file. Example is below.
+```
+user@server:~ $ sudo vi /etc/network/interfaces
+```
 * Keep adding new inet6 entries for as many IPv6 addresses as you require.
 * Use a [hex calculator](http://www.calculator.net/hex-calculator.html) to increment the last part of each address.
 * Initiate a Server Restart from the [Servers](https://my.vultr.com/) page once these edits are made.
 ```
+auto lo
+iface lo inet loopback
+
 auto ens3
 iface ens3 inet static
     address 45.32.234.119
