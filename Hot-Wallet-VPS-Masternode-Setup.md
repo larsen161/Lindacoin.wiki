@@ -1,4 +1,4 @@
-1. Login to your server
+1. Login to your server and become root
 ```
 user@server:~$ ssh user@server
 ```
@@ -6,12 +6,12 @@ user@server:~$ ssh user@server
 2. Clone the install scripts and run the first one
 ```
 user@server:~$ git clone https://github.com/larsen161/Lindacoin.git
-user@server:~# sh ~/Lindacoin/1.sh
+user@server:~# sudo sh ~/Lindacoin/1.sh
 ```
 
 3. After logging back in run the 2nd script
 ```
-user@server:~# sh ~/Lindacoin/2.sh
+user@server:~# sudo sh ~/Lindacoin/2.sh
 ```
 
 4. Get your wallets address so you can send 2,000,000 LINDA to it
