@@ -12,10 +12,10 @@ Some of these providers also supply dedicated hosting.
 * [Vultr](https://www.vultr.com/?ref=7394984) ($10 credit with this link)
 * [Virmach](https://billing.virmach.com/aff.php?aff=4371)
 * [Linode](https://www.linode.com/pricing)
-* [Quadranet] https://www.quadranet.com/infracloud (accepts BTC, LTC, ETH)
+* [Quadranet](https://www.quadranet.com/infracloud) (accepts BTC, LTC, ETH)
 * [Hostodo](https://hostodo.com/cloud.html)
 * [Ramnode](https://ramnode.com/vps.php)
-* [Wholesaleinternet] https://www.wholesaleinternet.net/vps/)
+* [Wholesaleinternet](https://www.wholesaleinternet.net/vps/)
 * [Kimsufi](https://www.kimsufi.com/us/en/vps-ssd.xml)
 * [OVH] https://www.ovh.com/world/vps/vps-ssd.xml)
 
