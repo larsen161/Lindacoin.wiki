@@ -6,7 +6,9 @@
 # Introduction
 The following is a collection of information regarding the [Lindacoin](https://lindacoin.com/) project primarily focused on using the wallet on Linux but has details for setting up on Mac and Windows as well.
 
-# VPS Providers
+# Server Providers
+
+## VPS
 Some of these providers also supply dedicated hosting.
 * [Digital Ocean](https://m.do.co/c/4c263af301cf) ($10 credit with this link)
 * [Vultr](https://www.vultr.com/?ref=7394984) ($10 credit with this link)
@@ -19,7 +21,7 @@ Some of these providers also supply dedicated hosting.
 * [Kimsufi](https://www.kimsufi.com/us/en/vps-ssd.xml)
 * [OVH](https://www.ovh.com/world/vps/vps-ssd.xml)
 
-# Dedicated Providers
+## Dedicated Servers
 * [AWS](https://aws.amazon.com/) (1 yr Free Tier)
 * [GCP](https://cloud.google.com/free/) ($300 credit, + Always Free Tier)
 * [Azure](https://azure.microsoft.com/en-gb/free/) ($200 credit)
