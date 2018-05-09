@@ -4,7 +4,7 @@
 * [Multi Masternode Setup](https://github.com/larsen161/Lindacoin/wiki/Multi-Masternode-Setup)
 
 # Introduction
-The following is a collection of information regarding the [Lindacoin](https://lindacoin.com/) project primarily focused on using the wallet on Linux.
+The following is a collection of information regarding the [Lindacoin](https://lindacoin.com/) project primarily focused on using the wallet on Linux but has details for setting up on Mac and Windows as well.
 
 # VPS Providers
 Some of these providers also supply dedicated hosting.
