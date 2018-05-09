@@ -30,9 +30,17 @@ user@server:~ $ sudo cp /usr/local/bin/Lindad00 /usr/local/bin/Lindad01
 user@server:~ $ sudo cp /usr/local/bin/Lindad00 /usr/local/bin/Lindad02
 ```
 # Network Configuration
-If you run multiple servers, you can benefit from running them in the same region so that you can speed up block sync time and reduct data transfer costs. When you create your 2nd server, ~/.Linda00/Linda.conf can connect directly to the the same local IP of your first server.
+If you run multiple servers, you can benefit from running them in the same region so that you can speed up block sync time and reduce data transfer costs. When you create your 2nd server, ~/.Linda00/Linda.conf can connect directly to the the same local IP of your first server.
 
+## Enable Private Networks
+After clicking into your server head to **Settings > IPv4 > Public Network**
+
+## Enable IPv6
+Head to Settings > IPv6
+
+## Network Adapter on Server
 **/etc/network/interfaces**
+* Get a sample configuration by heading to the link under **Settings > IPv4 > Public Network > networking configuration**
 * Keep adding new inet6 entries for as many IPv6 addresses as you require.
 * Use a [hex calculator](http://www.calculator.net/hex-calculator.html) to increment the last part of each address.
 * Initiate a Server Restart from the [Servers](https://my.vultr.com/) page once these edits are made.
