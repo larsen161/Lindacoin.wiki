@@ -4,7 +4,7 @@ You'll notice that there's no wallet.dat file currently on the system so when yo
 
 **OVA File Locations**
 * [nofile.io](https://nofile.io/f/T3Zw2BESBka/mn-local-01.ova)
-* [Google Drive]()
+* [Google Drive](https://drive.google.com/file/d/1hJpzpC0bM-BqtI6VfByvYIGoK8UEaGQF/view?ts=5af3ddfe)
 * [Mega](https://mega.nz/#!bt8ADLrI!FtkqRDIRmqtMoPUUtYWmGS86O7Px9XCHen57T_EreEo)
 
 **Getting Started Video**
