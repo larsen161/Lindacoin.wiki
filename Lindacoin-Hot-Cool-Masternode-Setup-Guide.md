@@ -99,6 +99,7 @@ daemon=1
 staking=0
 server=1
 listenonion=0
+maxconnections=128
 addnode=seed1.linda-wallet.com
 addnode=seed2.linda-wallet.com
 addnode=seed3.linda-wallet.com
