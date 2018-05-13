@@ -16,3 +16,6 @@ root@server:~$ bash ~/Lindacoin/setup.sh
 
 * Multiple Control Masternodes (Hot/Cool)
     * Pending validation
+
+# Example
+![staking completion example](http://g.recordit.co/GaUq0ZY2dc.gif)
