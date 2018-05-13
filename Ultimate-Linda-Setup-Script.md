@@ -9,13 +9,16 @@ root@server:~$ bash ~/Lindacoin/setup.sh
     * Currently working
 
 * Standalone Masternode (Hot)
-    * Pending validation
+    * Currently working
 
 * Control Masternode (Hot/Cool)
-    * Pending validation
+    * Currently working
 
 * Multiple Control Masternodes (Hot/Cool)
     * Pending validation
+
+* Cool wallet setup
+    * Pending additional code
 
 # Example
 ![staking completion example](http://g.recordit.co/GaUq0ZY2dc.gif)
