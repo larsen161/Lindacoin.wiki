@@ -3,6 +3,7 @@ All configurations below get you up and running with a fully bootstrapped Linda 
 root@server:~$ git clone https://github.com/larsen161/Lindacoin.git
 root@server:~$ bash ./setup.sh
 ```
+![setup screen](http://g.recordit.co/TNzDzmCA5s.gif)
 
 * Staking (Hot)
     * Currently working
