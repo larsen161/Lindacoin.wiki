@@ -1,5 +1,5 @@
 **^^^^^^^^^^^**
-**Currently Being migrated to the Ultimate Linda Setup Script**
+**Currently Being migrated to the [Ultimate Linda Setup Script](https://github.com/larsen161/Lindacoin/wiki/Ultimate-Linda-Setup-Script)**
 **^^^^^^^^^^^**
 
 5. Encrypt your wallet
