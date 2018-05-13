@@ -1,0 +1,17 @@
+All configurations below get you up and running with a fully bootstrapped Linda node(s).
+```
+root@server:~$ git clone https://github.com/larsen161/Lindacoin.git
+root@server:~$ bash ./setup.sh
+```
+
+* Staking (Hot)
+    * Currently working
+
+* Standalone Masternode (Hot)
+    * Pending validation
+
+* Control Masternode (Hot/Cool)
+    * Pending validation
+
+* Multiple Control Masternodes (Hot/Cool)
+    * Pending validation
