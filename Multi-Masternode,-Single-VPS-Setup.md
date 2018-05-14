@@ -97,10 +97,10 @@ NjU4MGM2N2Q4N2MyMTkxNzYzZWFhMzk4NzlkY2EyMDhkODViOGI4
 # Linda.conf Configuration
 ## ~/.Linda00/Linda.conf
 
-* Only your first instance should have Listen=1
+* Only your first instance should have `listen=1`
 * Where you see the first bind= use your own machines local IP address.
-* Replace the 2nd bind= and the masternodeaddr= with your own machines IPv6 address.
-* Replace masternodeprivkey= with the first result for 'masternode genkey' from your Cool wallet.
+* Replace the 2nd `bind=` and the `masternodeaddr=` with your own machines IPv6 address.
+* Replace `masternodeprivkey=` with the first result for 'masternode genkey' from your Cool wallet.
 ```
 #add your own rpcuser and rpcpassword values
 rpcuser=yourusername
