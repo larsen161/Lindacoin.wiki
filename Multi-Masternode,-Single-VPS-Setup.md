@@ -195,6 +195,8 @@ mn-local-02 [2001:19f0:5001:1fbf:5400:01ff:fe7a:7a42]:33840 NjU4MGM2N2Q4N2MyMTkx
 # .bash_alises
 Add these to your `~/.bash_aliases` file and use them to make it easier to run commands against each wallet. You then just run the command before the = to execute what is to the right. The 2nd alias for each allows you to then run commands like normal. For example you could run `Lindad00 rapairwallet` if needed.
 
+Once you edit `~/.bash_aliases` run `source ~/.bashrc` to load these into active memory.
+
 ```
 # Lindad00
 alias init00='Lindad00 -datadir=/root/.Linda00 -wallet=wallet00.dat'
