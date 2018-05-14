@@ -158,9 +158,9 @@ masternodeprivkey=ZjBlNTdlMDQyMTEyODEwNDM5MjZlNjM3MGM1MWQ0MDIwMmQzMjEx
 ```
 
 ## ~/.Linda02/Linda.conf**
-* Notice the rpcport= value has changed again
-* Again, point this instance to your first by using connect= and replacing with the local IP you used above
-* The bind= is your next IPv6 address.
+* Notice the `rpcport=` value has changed again
+* Again, point this instance to your first by using `connect=` and replacing with the local IP you used above
+* The `bind=` is your next IPv6 address.
 ```
 #add your own rpcuser and rpcpassword values
 rpcuser=myuser
