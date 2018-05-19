@@ -41,7 +41,7 @@ If you run multiple servers, you can benefit from running them in the same regio
 After clicking into your server head to **Settings > IPv4 > Public Network**
 
 ## Enable IPv6
-Head to Settings > IPv6
+Head to **Settings > IPv6**
 
 ## Edit Network Adapter
 * Get a sample configuration by heading to the link under **Settings > IPv4 > Public Network > networking configuration**
