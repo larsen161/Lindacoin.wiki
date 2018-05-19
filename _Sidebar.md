@@ -1,6 +1,6 @@
 * [Ultimate Linda Setup Script](https://github.com/larsen161/Lindacoin/wiki/Ultimate-Linda-Setup-Script)
-* [Hot VPS Masternode Setup](https://github.com/larsen161/Lindacoin/wiki/Hot-Wallet-VPS-Masternode-Setup)
-* [Hot Cool Masternode Setup](https://github.com/larsen161/Lindacoin/wiki/Lindacoin-Hot-Cool-Masternode-Setup-Guide)
+* [Masternode Setup (Hot)](https://github.com/larsen161/Lindacoin/wiki/Hot-Wallet-VPS-Masternode-Setup)
+* [Masternode Setup (Hot/Cool)](https://github.com/larsen161/Lindacoin/wiki/Lindacoin-Hot-Cool-Masternode-Setup-Guide)
 * [Multi Masternode Setup (Hot)](https://github.com/larsen161/Lindacoin/wiki/Multi-Masternode-Setup)
 * [Multi Masternode Setup (Hot/Cool)](https://github.com/larsen161/Lindacoin/wiki/Multi-Masternode,-Single-VPS-Setup)
 * [Linda Wallet in 5 min](https://github.com/larsen161/Lindacoin/wiki/Linda-Wallet-in-5-minutes-on-Ubuntu-16.04-using-VirtualBox)
