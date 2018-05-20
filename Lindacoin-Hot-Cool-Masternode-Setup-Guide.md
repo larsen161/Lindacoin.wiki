@@ -55,11 +55,7 @@ This detailed guide is a forked version from the initial one made by [NerdyUser]
 
 `user@server:~# git clone https://github.com/larsen161/Lindacoin.git`
 
-`user@server:~# sh ~/Lindacoin/1.sh`
-
-* Your VPS will reboot when the script is executed, you will get error "server unexpectedly closed network connection", press OK & wait 2 min before reconnecting. After reconnecting & logging in perform:
-
-`user@server:~# sh ~/Lindacoin/2.sh`
+`user@server:~# sh ~/Lindacoin/setup.sh`
 
 * You may see the following without being given a prompt, just hit **Enter** to get back to your shell.
 ```
