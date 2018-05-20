@@ -36,6 +36,8 @@ If you need any help, feel free to join us on Discord: https://discord.gg/SHNjQB
 
 **NB: Never give out these 2 keys to anyone. Copy these 2 files to a temporary notepad file. If the `masternode outputs` shows nothing you didn’t send yourself exactly 2M Linda or it isn’t confirmed yet.**
 
+* Shutdown your Linda wallet
+
 * Make a new file “masternode.conf” (no capital letters and save with quotes if using Notepad as your text editor) with the following text:
 ```
 MNName IpVps:33820 MasternodeGenkeyCoolWallet MasternodeOutputsCoolWallet Index
