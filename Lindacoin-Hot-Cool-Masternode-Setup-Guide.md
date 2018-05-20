@@ -38,7 +38,7 @@ If you need any help, feel free to join us on Discord: https://discord.gg/SHNjQB
 
 * Shutdown your Linda wallet
 
-* Make a new file “masternode.conf” (no capital letters and save with quotes if using Notepad as your text editor) with the following text:
+* Use the Notepad file you stored those values in and save the file as “masternode.conf” (no capital letters and save with quotes if using Notepad as your text editor) with the following format into your **%AppData%\Linda** folder:
 ```
 MNName IpVps:33820 MasternodeGenkeyCoolWallet MasternodeOutputsCoolWallet Index
 ```
