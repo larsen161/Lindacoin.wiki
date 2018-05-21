@@ -1,5 +1,5 @@
 # Introduction 
-The following is based on a server setup using [Vultr](https://www.vultr.com/?ref=7394984) and Ubuntu 16.04. Other VPS providers and OS configurations will be different. I am running 3 wallets currently on the $5, 1024MB, 1vCPU instance.
+The following is based on a server setup using [Vultr](https://www.vultr.com/?ref=7394984) and **Ubuntu 16.04**. Other VPS providers and OS configurations will be different. I am running 3 wallets currently on the $5, 1024MB, 1vCPU instance.
 
 # Swapfile
 This is imperative especially if you're running an instance with a low amount of RAM < 2GB. This swap file will help give your server more usable memory. I've used a 3GB swap and managing to run 3 concurrent wallets on a VPS with 1GB native RAM.
