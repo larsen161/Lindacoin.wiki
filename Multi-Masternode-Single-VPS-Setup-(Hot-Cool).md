@@ -265,9 +265,13 @@ masternode started remotely
 # Troubleshooting
 `Missing masternode input, please look at the documentation for instructions on masternode creation`
 
-If your masternode returns this when running 'masternode debug' it's very likely the blocks haven't updated.
+If your masternode returns this when running 'masternode debug' it's very likely that you need to initiate the `start-alias` for that MN instance.
 Otherwise, you might have missed a parameter in your Linda.conf file, check the following
 ```
 user@server:~ $ LindadXX getinfo | grep blocks
 user@server:~ $ vi ~/.LindadXX/Linda.conf
 ```
+
+`not capable masternode(cmd=debug): Could not connect to [2001:19f0:9002:1:0:1:2]:port`
+
+Edit your Linda.conf file and change to `listen=1`
