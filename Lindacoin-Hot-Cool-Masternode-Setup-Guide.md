@@ -32,6 +32,8 @@ If you need any help, feel free to join us on Discord: https://discord.gg/SHNjQB
 
 `masternode genkey`
 
+* repeat `masternode genkey` for as many wallet addresses that you have with 2M coins each.
+
 `masternode outputs`
 
 **NB: Never give out these 2 keys to anyone. Copy these 2 files to a temporary notepad file. If the `masternode outputs` shows nothing you didn’t send yourself exactly 2M Linda or it isn’t confirmed yet.**
@@ -43,8 +45,10 @@ If you need any help, feel free to join us on Discord: https://discord.gg/SHNjQB
 MNName IpVps:33820 MasternodeGenkeyCoolWallet MasternodeOutputsCoolWallet Index
 ```
 **Example**
+This shows multiple entries if you were to have another wallet address with an additional 2M coins.
 ```
 mn1 12.34.56.78:33820 NjU4MGM2N2Q4N2MyMTkxNzYzZWFhMzk4NzlkY2EyMDhkODViOGI4 ZjYzYzc4ZTMxNTQzMzU1NzEyMWYwYzUyNGMyZDBmMjI0YjZkMmJjMDMxZjMyYTk3 1
+mn2 23.45.67.89:33820 ZjBlNTdlMDQyMTEyODEwNDM5MjZlNjM3MGM1MWQ0MDIwMmQzMjEx MDYxZjlhMzU2N2JmM2U2NjFlNWEyZDJmYWU0ZmVhMmYxNWU4OTI1NWI3OTE4ZmRi 1
 ```
 
 * Save this file and open your Linda software again
