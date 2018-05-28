@@ -28,7 +28,7 @@ If you need any help, feel free to join us on Discord: https://discord.gg/SHNjQB
 * Open your Linda wallet again and copy your **mn1** address. Send EXACTLY 2,000,000 LINDA to this address. If you send these coins directly from an exchange note exchange fees.
 * Your wallet now needs some time (from couple of minutes to couple of hours) to sync the remaining blocks
 * You will have to wait for 15 confirmations until the next steps for the Cool Masternode setup (you can continue with Hot wallet installation in the meantime).
-* When your transaction has 15 confirmations, go to **Help – Debug window – Console** and perform 2 commands:
+* When your transaction has 15 confirmations, go to **Help –> Debug window –> Console** and perform 2 commands:
 
 `masternode genkey`
 
