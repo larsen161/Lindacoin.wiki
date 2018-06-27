@@ -226,9 +226,9 @@ alias stop02='Lindad02 -rpcuser=yourusername -rpcpassword=yourpassword -rpcport=
 # Running it all
 Now that you have all of the above configured go ahead and initialise each of your VPS wallets.
 ```
+user@server:~ $ init00
 user@server:~ $ init01
 user@server:~ $ init02
-user@server:~ $ init03
 ```
 
 Over on your Cool wallet (assuming Windows), make sure your wallet is running and open the Debug Console. Run the following and look for the expected results.
