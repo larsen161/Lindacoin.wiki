@@ -4,11 +4,11 @@ The following is based on a server setup using [Vultr](https://www.vultr.com/?re
 # Swapfile
 This is imperative especially if you're running an instance with a low amount of RAM < 2GB. This swap file will help give your server more usable memory. I've used a 3GB swap and managing to run 3 concurrent wallets on a VPS with 1GB native RAM.
 ```
-user@server:~ $ fallocate -l 3G /swapfile
-user@server:~ $ chmod 600 /swapfile
-user@server:~ $ mkswap /swapfile
-user@server:~ $ swapon /swapfile
-user@server:~ $ sudo echo -e "/swapfile none swap sw 0 0 \n" >> /etc/fstab
+root@server:~ $ fallocate -l 3G /swapfile
+root@server:~ $ chmod 600 /swapfile
+root@server:~ $ mkswap /swapfile
+root@server:~ $ swapon /swapfile
+root@server:~ $ sudo echo -e "/swapfile none swap sw 0 0 \n" >> /etc/fstab
 ```
 
 # Linda -datadir Configuration
@@ -17,11 +17,11 @@ user@server:~ $ sudo echo -e "/swapfile none swap sw 0 0 \n" >> /etc/fstab
 * Copy your data into new datadir locations (repeat more times as necessary).
 * Remove the copied wallet.dat files as these will need to be generated again.
 ```
-user@server:~ $ mv .Linda .Linda00
-user@server:~ $ mv ~/.Linda00/wallet.dat ~/.Linda00/wallet00.dat
-user@server:~ $ cp -R .Linda00 .Linda01
-user@server:~ $ cp -R .Linda00 .Linda02
-user@server:~ $ rm ~/.Linda01/wallet00.dat ~/.Linda02/wallet00.dat
+root@server:~ $ mv .Linda .Linda00
+root@server:~ $ mv ~/.Linda00/wallet.dat ~/.Linda00/wallet00.dat
+root@server:~ $ cp -R .Linda00 .Linda01
+root@server:~ $ cp -R .Linda00 .Linda02
+root@server:~ $ rm ~/.Linda01/wallet00.dat ~/.Linda02/wallet00.dat
 ```
 # Lindad Configuration
 ```
